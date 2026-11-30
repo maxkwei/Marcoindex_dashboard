@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-11-29 06:06:40 (UTC)",
+  "updated_at": "2026-11-30 06:47:38 (UTC)",
   "latest_macro": {
     "fed_rate": 3.88,
-    "us10y_yield": 4.94,
-    "us20y_yield": 5.34,
+    "us10y_yield": 4.85,
+    "us20y_yield": 5.28,
     "cpi": 337.48,
     "core_cpi": 339.9,
     "pmi": 97.0,
-    "usdtwd": 32.92,
-    "usdjpy": 159.51,
+    "usdtwd": 32.95,
+    "usdjpy": 159.68,
     "usdcny": 6.65,
-    "oil": 83.08,
-    "gold": 3668.5,
-    "dxy": 104.01
+    "oil": 84.34,
+    "gold": 3681.9,
+    "dxy": 104.21
   },
   "history": {
     "fed_rate": {
@@ -338,7 +338,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         5.87,
@@ -661,6 +662,7 @@
         3.63,
         3.63,
         3.63,
+        3.88,
         3.88,
         3.88
       ]
@@ -988,7 +990,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         6.68,
@@ -1312,7 +1315,8 @@
         4.75,
         4.75,
         5.29,
-        4.94
+        4.94,
+        4.85
       ]
     },
     "us20y_yield": {
@@ -1638,7 +1642,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         6.72,
@@ -1962,7 +1967,8 @@
         5.28,
         5.24,
         5.68,
-        5.34
+        5.34,
+        5.28
       ]
     },
     "cpi": {
@@ -2288,7 +2294,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         169.3,
@@ -2612,6 +2619,7 @@
         332.81,
         334.13,
         336.3,
+        337.48,
         337.48
       ]
     },
@@ -2938,7 +2946,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         179.3,
@@ -3262,6 +3271,7 @@
         336.79,
         337.76,
         338.9,
+        339.9,
         339.9
       ]
     },
@@ -3588,7 +3598,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         49.0,
@@ -3911,6 +3922,7 @@
         92.0,
         97.0,
         102.0,
+        97.0,
         97.0,
         97.0
       ]
@@ -4238,7 +4250,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         30.75,
@@ -4562,7 +4575,8 @@
         32.27,
         31.67,
         31.85,
-        32.59
+        32.59,
+        32.97
       ]
     },
     "usdjpy": {
@@ -4888,7 +4902,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         107.33,
@@ -5212,7 +5227,8 @@
         159.16,
         159.74,
         157.25,
-        157.47
+        157.47,
+        158.76
       ]
     },
     "usdcny": {
@@ -5538,7 +5554,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         8.28,
@@ -5862,7 +5879,8 @@
         6.75,
         6.72,
         6.7,
-        6.65
+        6.65,
+        6.68
       ]
     },
     "oil": {
@@ -6188,7 +6206,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         27.65,
@@ -6512,7 +6531,8 @@
         86.16,
         87.03,
         97.18,
-        107.56
+        107.56,
+        82.24
       ]
     },
     "gold": {
@@ -6838,7 +6858,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         278.3,
@@ -7162,6 +7183,7 @@
         4107.0,
         4481.5,
         4186.7,
+        3898.9,
         3898.9
       ]
     },
@@ -7488,7 +7510,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         105.13,
@@ -7812,34 +7835,35 @@
         99.8,
         99.43,
         101.45,
-        101.88
+        101.88,
+        104.01
       ]
     }
   },
   "news": [
     {
-      "title": "輝達風波落幕 AI投資告別單押、聚焦分散與長期價值 - 自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iWnlhTGdkY29odHktaTJzc0JLaVlQaV9zVl94M3U5MkNvM0dIZGJTUHJHdHRTMDExa0hkSFhaaFY2LUc4NkxoUjdJM1lXR3ZfNXBoWlZ6ekY?oc=5",
-      "published": "Sun, 29 Nov 2026 03:30:00 GMT",
-      "source": "自由時報"
+      "title": "十年期美債殖利率逼近5%大關 國銀：美債價格反彈力道有限 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGT2hwWkZ4QlFxc3FYaTFQdFU4UDhXUkVfSVlyRTNReUY5dEo1NThhdlpicG82R0ZpLUpVQXhCM0ZSQmdSWVYyQ1ZoUWVVN2VO0gFWQVVfeXFMTkViMHl2Z1EtSzVjMHVfcFJudmZtRGJEX0dOaUxPRHcxUkIya1FQekIwRVYyNUl3QmFaNEV2eXFXM05HM1I3aTFKWmlSb2R3cWIxeUtzOWc?oc=5",
+      "published": "Mon, 30 Nov 2026 05:00:15 GMT",
+      "source": "UDN"
     },
     {
-      "title": "美債殖利率走高迎布局契機- 日報 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkaVhNWFl0RjVKZ09kUEk0ckljay1HckpmY0ExSElXM3ZhS0hBanFIVlFZZ21IVFQ3Rzk1NVJzX2FnTnVHRXExSHlpX0g0YWpWeVJaYktsVzY1NmF5dG8w?oc=5",
-      "published": "Wed, 25 Nov 2026 19:00:00 GMT",
-      "source": "工商時報"
+      "title": "《美債》靜待11月非農報告 10年債殖利率逼近5% - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdnB1bXNiRGlPcW5sekJHNTJ1NEFCbTZSMDJ4c05nTnFjLXV3dG92Q0NBYjhZZ0dTTjVibU9wRFdvaGlodHJzZ3VNbnZkTXJXcWF2N0RJa0k1WHFTb2lHNGJ6Qnh6UTVybHBEQWNOYkNaR1VlWVA5VGNBSkRtWkFMdHUzZGNqTEJ0RXozR1pxYkdaQQ?oc=5",
+      "published": "Sun, 29 Nov 2026 22:55:00 GMT",
+      "source": "MoneyDJ"
     },
     {
-      "title": "美元指數突破104，創近20個月新高！歐元匯率累跌7% - Mitrade",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12WHVsQWZUZHl3aHl6aVJjMmhlMURkX2c1c3dpbGxGaHR6czd0T1hPYmtHcmw4MmI3Qkx2LU9pdkZCcXpvQVNSUm0zSkh3QjFnWTFtc1dYNGdhaDE1U05yckZUWTBvSk1qVGxmMGxTclFXSzZL?oc=5",
-      "published": "Tue, 24 Nov 2026 07:28:08 GMT",
-      "source": "Mitrade"
+      "title": "美元指數攀高湧換匯潮！合庫雙幣優利定存 美元最高4.2%澳幣4.05% - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2Wk1uSHNOUUdCem5hSTVubG1vcXhKalhYY002QS1WTGc5UXRxalV6X2NHMEttTlR4cmNvalEtdVFyN1RIdVdWbFRmU2Z6TDg?oc=5",
+      "published": "Mon, 30 Nov 2026 01:15:35 GMT",
+      "source": "鉅亨網"
     },
     {
-      "title": "日圓轉強空間受限 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pU2lFRkgwaV9RaFFfOF9TTEhJWmpiVGZSbzN3R3pOX25IdUpFdXk5YVhSMWllbHExcVJfM0xmRTF3aUhJc1Ewcjd6bkFpQ0ZDYUhveUdhQndWUdIBX0FVX3lxTE9QbzNRTFRMVjNfMzNGQjBxMW9DSkxJeEFXQjJVNlZUS2lGSEs1bzMxdGZKeDVIbFFpTGVHMzdHb1RZbndiMzlNZ0xzdEJ2WHdWLU05TVp2UHRoUTllSktR?oc=5",
-      "published": "Sat, 28 Nov 2026 16:52:17 GMT",
-      "source": "經濟日報"
+      "title": "4萬點重現！台股強彈帶不動台幣 匯市緊盯本週兩大變數 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PeUxuUjNrclNYN3FILVh5STBscTRGMTJ4MXZ6ZDZ0dl9zbHlXbFFtWW5RMV9neXZDTHhzanJwRXhheGZ5dnFGeVRyMzhaUVU3Z01UVkF0Ui1vcVVnRktJ0gFkQVVfeXFMUFp4ejJVZFRjVXljNE1hbm1OWHVDYzhaOTNMOUZUV0hCWDRsWWpvcEFBNzFOc19TenYwdEVjaVBRUTh3LVo0YklIWUJxMEZXbkhMcVM2b0VWc3ZGUk5pZnpJNk9LbA?oc=5",
+      "published": "Mon, 30 Nov 2026 03:51:51 GMT",
+      "source": "自由財經"
     },
     {
       "title": "【今日要聞】金銀銅齊漲！白銀價格飆升7%，原油價格4連漲 - Mitrade",
