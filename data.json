@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-01 14:51:07 (UTC)",
+  "updated_at": "2026-12-02 20:34:30 (UTC)",
   "latest_macro": {
-    "fed_rate": 3.88,
-    "us10y_yield": 4.94,
-    "us20y_yield": 5.36,
+    "fed_rate": 3.89,
+    "us10y_yield": 4.93,
+    "us20y_yield": 5.35,
     "cpi": 337.48,
     "core_cpi": 339.9,
     "pmi": 97.0,
-    "usdtwd": 32.91,
-    "usdjpy": 159.93,
+    "usdtwd": 32.96,
+    "usdjpy": 160.82,
     "usdcny": 6.66,
-    "oil": 85.98,
-    "gold": 3655.5,
-    "dxy": 104.41
+    "oil": 87.05,
+    "gold": 3690.8,
+    "dxy": 104.83
   },
   "history": {
     "fed_rate": {
@@ -664,7 +664,7 @@
         3.63,
         3.88,
         3.88,
-        3.88
+        3.89
       ]
     },
     "us10y_yield": {
@@ -1316,7 +1316,7 @@
         4.75,
         5.29,
         4.94,
-        4.94
+        4.93
       ]
     },
     "us20y_yield": {
@@ -1968,7 +1968,7 @@
         5.24,
         5.68,
         5.34,
-        5.36
+        5.35
       ]
     },
     "cpi": {
@@ -6532,7 +6532,7 @@
         87.03,
         97.18,
         107.56,
-        82.24
+        82.77
       ]
     },
     "gold": {
@@ -7836,22 +7836,22 @@
         99.43,
         101.45,
         101.88,
-        104.01
+        104.39
       ]
     }
   },
   "news": [
     {
-      "title": "Fed 升息預期升溫！如何運用 FedWatch 與 10Y 期貨掌握2027交易機會？ - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qNEY5aXBvYjYteGVrU1F5dGdBbnpJT2ktYnBvWEFlM2MtdHZESWlsa2dYaE4zZm4tejQ5bkRhWUkxRHBYQ041MEhXcjZVV3dEY05VbF9YQ1dRTmVlbEZoMW5XWXc3MnJIclVWRHhjRE9SalRGNnBIYkh1OUNxZ28?oc=5",
-      "published": "Tue, 01 Dec 2026 06:07:59 GMT",
-      "source": "CME Group"
+      "title": "美債殖利率與油價同步漲、美股卻沒跌 這次為何反成美國經濟好消息？ - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QT2pyTXJJSTdSQ3dGb3ktMjJRSFBrVVAzbzdtR1RNbThrRXdSTFNkS2xiaklwa0NNRVlWVnp4bXcyclpXUGZoZmpzRUlkajQ?oc=5",
+      "published": "Wed, 02 Dec 2026 17:33:20 GMT",
+      "source": "鉅亨網"
     },
     {
-      "title": "美債總額衝上40兆美元 再融資洪峰限縮聯準會降息空間 - 商傳媒",
-      "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOb3VGWDFSbDQ0al82RUVBLUpVWDlqaUkwRFZiOGkyYTRzTjJqbXR6aDUxQzZhUHI4WTRFekRUdGJJWkk4WGpWdG5mWXFuZUl2SVJ2V1hldTVZVWdQNzlwRF9uVUxzbE1RdGMwTnJ2angzNk5zdE9Oa3E0QmVXMmxYX24wQkYwUUE4MS1PM2hBX1l3LUZHQ2RWSjdUTWIxWENxMGhiZkRybHhjM296SHBPekdqemdKNEt3MXJXSlF5b1Z1SGtzTjhOYXI0NjlYclV4Tld4SmxJVmVqN24zZjFxMlA3QkpTc0FiR29xdFR3VTFaczFPcGJQbU4zOUpiMDVkcHdGMzBDY1VlU2JkU3paU2thUHFKcm9JbWo0am8yZGZQSDN4dC10NEZIX3JTako3aEg4UENxSVpURTFqYkFnUmpiTG5LSHFndUwzNjhnc2FLZWZGUGg3eFR5bk10Z1pQWDN0VlpfLUhtWTZjOEJWc1VsbFVGbE1xbWc?oc=5",
-      "published": "Tue, 01 Dec 2026 10:15:08 GMT",
-      "source": "商傳媒"
+      "title": "美債殖利率破5%! 聯準會12月升息箭在弦上| 金融 - 非凡新聞台",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuQnVHREVvS0VjRVlVcG5Jam9RVC1UM29lc1JHZjR0c0Y1VUxkNlliLTFfVXJueGJ6NjVPZTJoWkR0MHpacVJpak02SDUyQVN0TzY3QlhqUnNKMTd6RlFPaHNjelBmT1RiWEpKY1hMaXUyUm5qSHNjd1RzWQ?oc=5",
+      "published": "Wed, 02 Dec 2026 10:13:16 GMT",
+      "source": "非凡新聞台"
     },
     {
       "title": "歐元匯率創20個月新低！美元指數2026年漲6%，未來走勢如何？ - Mitrade",
@@ -7860,22 +7860,22 @@
       "source": "Mitrade"
     },
     {
-      "title": "聯準會升息預期撐腰美元 新台幣震盪1.22角收小紅 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxQ1FlRFdLMkdVYTZyVkVLTllKOFJURTN4S0FLd2xYNmhoaGk0N1BjWXU1VzJKaHVUTy1UU0NkVFdxeWxpaFl6ZkFQUFBOemhhZzhISVdhdXNZc1JMRkZr0gFkQVVfeXFMT0dtM0JhZGNxU1A3SDNuQS1XNHAteHp4NkdNdmJVYU1DWi1udE1HOXZHUFpKNlV3QWhLWWIxeFdneENIX3BfSnN6WDZYY0V2NVZoc2I4QThieU1PX2VkR0lxTTQ4Xw?oc=5",
-      "published": "Tue, 01 Dec 2026 10:19:19 GMT",
-      "source": "自由財經"
+      "title": "美元指數攀高湧換匯潮！合庫雙幣優利定存 美元最高4.2%澳幣4.05% - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLNHlNcFoxd1lVWE1kMVlYRHRQX3Q5NURWV0RjTE50R2V6dmZjQ1NFZmdrd2xlQ3psSmFHWWpIb29iSVF6bjJUaU5IRXMxb1J3dHBkMEwwTzFkUDdiaVdvVkJYRmo?oc=5",
+      "published": "Mon, 30 Nov 2026 01:15:00 GMT",
+      "source": "TradingView"
+    },
+    {
+      "title": "荷姆茲又傳油輪觸雷！布蘭特原油再登95美元金價承壓續弱- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPel91V05WRTJoRW5PUExVZEZianlOTGRIYUY1NTNlT1ZsVWp1N3E5NzdwaVBoUlJYWHJFR29RaDB6MFhOUWUtZjdLdUp1Nkd6UlY3aGI2Y2FfNExsS0FneUtETmk2S3ZfM1pfa0kxakdwTXk4bE9UQko4dUdhemlTSFR0eHEzakc0WU84ZkpwaEJRZw?oc=5",
+      "published": "Wed, 02 Dec 2026 09:04:00 GMT",
+      "source": "MoneyDJ"
     },
     {
       "title": "【財經縱覽】：美元延續強勢！黃金受阻3700、WTI原油兩連跌，費半指數漲2.74%，Anthropic飆逾15% - Mitrade",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MR2QzR0w4NjdTLWNET1VaaFR2NTZXNW5aZkl5WWMxZjExYXdJN0NlbFM4VFN4S3p6NkxKOVl4bmQwVkpjaUVwRTNiUTFMbHQ4OHl0TGRBR3NhcnpuVDVWNjBhRk5uNkVrNVFGLVVMR3VKWkx4b2w4aUhYNnY1WGs?oc=5",
       "published": "Tue, 01 Dec 2026 00:31:13 GMT",
       "source": "Mitrade"
-    },
-    {
-      "title": "金價、比特幣和原油：經歷慘淡的11月後應對12月美聯儲考驗 - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTVdObU5CTzc0NHZEZTR1b05MVktQRnlQRmFwVXdhM0wza2tfeW1meUZVZUlWejQzWTItTDEybHU4em1PZS1qVUFtaGJPa2hUSWlCYzBRYTU3RVF2cmxRYzRrUWxlQ1pEek1DbFJ6RWtsYnd6T3lXelU4bno3NjBwTS0tMUN0X2JsOXYwOXJtUE5uNmgyajQ4MVl5dDBTajMwbV8tdmFMeWR2SW5mTDNSeE1hSHdNTXpHdXlXUWdRY3cxN1JDTThRQVJLYVJBdk9JRWg4UGF3?oc=5",
-      "published": "Tue, 01 Dec 2026 09:32:56 GMT",
-      "source": "FXStreet"
     }
   ]
 }
