@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 00:08:39 (UTC)",
+  "updated_at": "2026-12-05 06:32:47 (UTC)",
   "latest_macro": {
     "fed_rate": 3.89,
     "us10y_yield": 4.93,
@@ -8,11 +8,11 @@
     "core_cpi": 339.9,
     "pmi": 97.0,
     "usdtwd": 32.92,
-    "usdjpy": 160.86,
-    "usdcny": 6.66,
-    "oil": 84.4,
-    "gold": 3752.9,
-    "dxy": 105.05
+    "usdjpy": 160.93,
+    "usdcny": 6.67,
+    "oil": 83.15,
+    "gold": 3783.3,
+    "dxy": 104.9
   },
   "history": {
     "fed_rate": {
@@ -7842,10 +7842,10 @@
   },
   "news": [
     {
-      "title": "MoneyDJ新聞 2026-12-04 06:59:25 李彥瑾 發佈 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOei0yQXM1NWVSb0k0akU1OWIyWXpXSWNxMktFZkRtUHd5bG9uRGxZRkY3blJLRVJMcjVKY2VPN2gyVVkyd3J2cnVQM19KbEFJOWhQS1M5dWk1N01CdVE3UzdVdF9JR2pEaHd5VmhUa2YyN1V1VHlXcFJJZG9FZ2dZNWdHQVRsQkc5UFhxa2xycTFPT1k?oc=5",
-      "published": "Thu, 03 Dec 2026 23:10:46 GMT",
-      "source": "MoneyDJ"
+      "title": "美國非農就業數據即將出爐 將考驗美債殖利率波動及聯準會利率預期 | 國際焦點 | 國際 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11MVRHR08xaU9aYUZpSWxrUzk5WndEb1NGU3JJUmZmdkxMSER4VFpubE5aRDIzaE5GY0tvbS1oSVpJVWctQnA4TlpiU1VKMXl2ZENtSkp6NDQ0Zw?oc=5",
+      "published": "Fri, 04 Dec 2026 11:49:23 GMT",
+      "source": "經濟日報"
     },
     {
       "title": "Fed 升息預期升溫！如何運用 FedWatch 與 10Y 期貨掌握2027交易機會？ - CME Group",
@@ -7854,28 +7854,28 @@
       "source": "CME Group"
     },
     {
-      "title": "美元指數突破105關口！歐元、英鎊匯率創20個月新低 - Mitrade",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CWXJKcE5ORHI1eU9zb0lycWtYbDJiQ3RIbXFyNGMxWE53RjItSnJxYXVfbkVjd2J0TmZXdWp2bXcxWC1ZbzNBRFh2dERncjRuVWFPTE9rZVZSWDRsTVUtUlFxSk13QUZNT3MtRmRncVNfbVFpa2c?oc=5",
-      "published": "Thu, 03 Dec 2026 09:25:48 GMT",
-      "source": "Mitrade"
+      "title": "央行外匯局長蔡烱民看美元指數 差不多到頂了 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNRDYzaHF1Mkh4Z2dfaENTVlhkSDVuTGFPd3JsS3hnSFkzeHlhbkNtLVNRN1huT3oxOTRjSDNoQl82cjMwZ1Z1WkxHNVVOaDZj0gFWQVVfeXFMT1NudVJMZUdaT1VVWUVNaERWa2pzZ2psa2MxLVZ2NzVJWW1yNHdnVDVWN1lDd3V2Q1ltRHV5dlVKelgzNmlOVDMtSHlrNDVPUG5SeUlYc3c?oc=5",
+      "published": "Fri, 04 Dec 2026 19:00:07 GMT",
+      "source": "UDN"
     },
     {
-      "title": "美元指數破105，非美貨幣普遍承壓，全球市場警報拉響? - EBC Financial Group",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yNkxlYWNQdDB4Y3RMX2cySnJDQkZjcXZrM3BMUnNmY204dDVHN2QtcnBGOHIxWWplNy1fdG43WVBXczBrNnF2aFJGWDV2ekZWcjVkQQ?oc=5",
-      "published": "Thu, 03 Dec 2026 09:45:00 GMT",
-      "source": "EBC Financial Group"
-    },
-    {
-      "title": "黃金狂飆、位元幣暴跌觸發避險潮；原油暴跌3%、白銀同步衝高 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZDJlR21KQmVROFJHRGdIYjZaZkpvcFVTdUhnVFpQcDRLeU5ndWVQTWYxdUNRTGp6bExqeE1KYnhNVFRKWm9XUUhfZFZIUzFQQzhSc1prSzB2N3lHd0ctXzRYbUJKeU5Eb0hZWUwyMWY3SENKRUpoQkVNUElpVE1rMGpPV1Rmb2FQYUd4amRn?oc=5",
-      "published": "Thu, 03 Dec 2026 23:18:02 GMT",
-      "source": "CMoney投資網誌"
+      "title": "美元指數衝105 央行外匯局長蔡烱民：升息預期已反映、差不多到頂 - BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JdlZhUVNOXzdCWUJqTXk1SnZaWktiaGtXMjhOR2phdV8wMFBwSFIydVNoWk9vWGZCeGszYldLdjdpVjFVZWJOekV2VlJRUTJJX2hOaHRzMkFXWnhicVJNR3ZQb2Y2OGk5TVpDYl9odDB0RmlMbUYwQXVR?oc=5",
+      "published": "Fri, 04 Dec 2026 23:25:00 GMT",
+      "source": "BigGo 財經"
     },
     {
       "title": "荷姆茲又傳油輪觸雷！布蘭特原油再登95美元金價承壓續弱- 新聞 - MoneyDJ",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPel91V05WRTJoRW5PUExVZEZianlOTGRIYUY1NTNlT1ZsVWp1N3E5NzdwaVBoUlJYWHJFR29RaDB6MFhOUWUtZjdLdUp1Nkd6UlY3aGI2Y2FfNExsS0FneUtETmk2S3ZfM1pfa0kxakdwTXk4bE9UQko4dUdhemlTSFR0eHEzakc0WU84ZkpwaEJRZw?oc=5",
       "published": "Wed, 02 Dec 2026 09:04:00 GMT",
       "source": "MoneyDJ"
+    },
+    {
+      "title": "黃金狂飆、位元幣暴跌觸發避險潮；原油暴跌3%、白銀同步衝高 - CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZDJlR21KQmVROFJHRGdIYjZaZkpvcFVTdUhnVFpQcDRLeU5ndWVQTWYxdUNRTGp6bExqeE1KYnhNVFRKWm9XUUhfZFZIUzFQQzhSc1prSzB2N3lHd0ctXzRYbUJKeU5Eb0hZWUwyMWY3SENKRUpoQkVNUElpVE1rMGpPV1Rmb2FQYUd4amRn?oc=5",
+      "published": "Thu, 03 Dec 2026 23:18:02 GMT",
+      "source": "CMoney投資網誌"
     }
   ]
 }
