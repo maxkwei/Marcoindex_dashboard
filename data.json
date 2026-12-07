@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 06:19:39 (UTC)",
+  "updated_at": "2026-12-07 06:48:02 (UTC)",
   "latest_macro": {
     "fed_rate": 3.89,
     "us10y_yield": 4.93,
@@ -7,12 +7,12 @@
     "cpi": 337.48,
     "core_cpi": 339.9,
     "pmi": 97.0,
-    "usdtwd": 32.92,
-    "usdjpy": 160.93,
+    "usdtwd": 32.99,
+    "usdjpy": 160.72,
     "usdcny": 6.67,
-    "oil": 83.15,
-    "gold": 3783.3,
-    "dxy": 104.9
+    "oil": 84.21,
+    "gold": 3794.6,
+    "dxy": 104.94
   },
   "history": {
     "fed_rate": {
@@ -7842,22 +7842,22 @@
   },
   "news": [
     {
-      "title": "美10月通膨創3年新高　市場預期聯準會下週將重啟升息 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3TFBCM0FWc1dMenhtQldxVGxhdWZLbklXNnBwQnZxNURDUjVTYXJUZGxpWFl1aTQ2dnFValVhMzQwVHA5b1ZjQnlCYlRnMDUzc0tlMXpqb3J2TlNjU184ZTZzdm1oSmN5enJZVndOUklWNGVvcFFV0gFfQVVfeXFMTy1INHJTaEZUc3pTZ2UwM2tTTlh3WHZJazlyNmJaSExUTUZhZm1RRnJkUllkVkM1bFVWakRkeWx4djlWb1lzeFlyMWF2N3llMkw3ZWJsaTYwVnhCLTg3UTg?oc=5",
-      "published": "Sun, 06 Dec 2026 03:21:37 GMT",
-      "source": "經濟日報"
+      "title": "Fed利率走向撲朔迷離！投資人升息、降息兩頭都防| 全球財經| 全球 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3elA3aGtxYmFORzRiTFVSSV9jaDF6UzBucmR0azJFMEpDZko2ZTl2Z2Zzd2pXNzA3WlJheGFBSHVubnVNb2tXQ2hxc0M3YmRu?oc=5",
+      "published": "Mon, 07 Dec 2026 04:54:16 GMT",
+      "source": "UDN"
     },
     {
-      "title": "科技股高檔震盪：美債的避險功能回來了嗎？ - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80SU01RWJjSnlRSlpMcDVtVmdoR2dHM1lCSWs3ams2QnRLM2pjSXNoUHJYV0RHa1YzZ0xkSlBwMXBUUHdycnRrYnlpTmVhR0hlTG4zLVYxQXpCdEZqbHRsRUNJbG5TZ054Y0dGeUdROGxTRFpSLXNMWmwzSWVkTXc?oc=5",
-      "published": "Mon, 30 Nov 2026 19:18:19 GMT",
-      "source": "CME Group"
+      "title": "MoneyDJ新聞 2026-12-07 10:57:48 郭妍希 發佈 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc3hUTmtvV0pURzNwRUhZY2NTWDNMWnFFY2ctQWtOdGVnWEY2dmYyQ1hYX0dsaE1BRVZWVDd4RlFSZTRUWWd1RG9QejlhM3BZV1FMZTdUaHZ4ampKZmZabXJDc0l3M3dWSm02TkVNby1VdXRSMHJQd002VzR3WlN5eEx5UjdwNHlFQVR0RVJhVjctcE0?oc=5",
+      "published": "Mon, 07 Dec 2026 03:01:27 GMT",
+      "source": "MoneyDJ"
     },
     {
-      "title": "美元指數(USDindex)匯率, 走勢圖, 即時行情 - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2ZW1nZWtwLXBpenN2YTAyeXdvcWV5OVVTX1A1LWMtWXhLX1JNcVIxUW5HMWxPdFBfbW5OZGRKc2xXN3Mxd1FYM3FsajRaQkk2NmJOMmUweXBvVlk2?oc=5",
-      "published": "Sat, 05 Dec 2026 14:19:56 GMT",
-      "source": "Moomoo"
+      "title": "美國就業數據爆冷、美元轉弱，韓元兌美元匯率一度下探1,310韓元中段 - BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RdTc0NmlyQ0dQQWFydkdicWxyb0ctNVB4Q3NqTHhOaUlJYlFSQmdSeUxCSDI2cDUzNGxBSTdKdWlnbHhHeFNFSmx0YWZJcTNSZlNoYVR4NnRZaDUyQS12SVRhZGZhMzNYUTQ3QVEtMVU0emFRbmZpS3V3?oc=5",
+      "published": "Mon, 07 Dec 2026 00:05:00 GMT",
+      "source": "BigGo 財經"
     },
     {
       "title": "央行外匯局長蔡烱民看美元指數 差不多到頂了 - UDN",
@@ -7866,16 +7866,16 @@
       "source": "UDN"
     },
     {
+      "title": "加拿大學者預言2027年大宗商品大行情！黃金、白銀、原油首季有望同步飆漲 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BaWx3SjYtUlpXeEI2ZDMwT2lMZlJXZFhoSHI1X2hlTXQ3aTlWdGd0RnZ1MWh4TDNJaGpudVY4RTJrYXg1VzhMTE5qVGcxYkU?oc=5",
+      "published": "Sun, 06 Dec 2026 11:10:02 GMT",
+      "source": "鉅亨網"
+    },
+    {
       "title": "荷姆茲又傳油輪觸雷！布蘭特原油再登95美元金價承壓續弱- 新聞 - MoneyDJ",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPel91V05WRTJoRW5PUExVZEZianlOTGRIYUY1NTNlT1ZsVWp1N3E5NzdwaVBoUlJYWHJFR29RaDB6MFhOUWUtZjdLdUp1Nkd6UlY3aGI2Y2FfNExsS0FneUtETmk2S3ZfM1pfa0kxakdwTXk4bE9UQko4dUdhemlTSFR0eHEzakc0WU84ZkpwaEJRZw?oc=5",
       "published": "Wed, 02 Dec 2026 09:04:00 GMT",
       "source": "MoneyDJ"
-    },
-    {
-      "title": "黃金狂飆、位元幣暴跌觸發避險潮；原油暴跌3%、白銀同步衝高 - CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZDJlR21KQmVROFJHRGdIYjZaZkpvcFVTdUhnVFpQcDRLeU5ndWVQTWYxdUNRTGp6bExqeE1KYnhNVFRKWm9XUUhfZFZIUzFQQzhSc1prSzB2N3lHd0ctXzRYbUJKeU5Eb0hZWUwyMWY3SENKRUpoQkVNUElpVE1rMGpPV1Rmb2FQYUd4amRn?oc=5",
-      "published": "Thu, 03 Dec 2026 23:18:02 GMT",
-      "source": "CMoney投資網誌"
     }
   ]
 }
