@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 06:48:02 (UTC)",
+  "updated_at": "2026-12-08 10:09:24 (UTC)",
   "latest_macro": {
     "fed_rate": 3.89,
     "us10y_yield": 4.93,
@@ -7,12 +7,12 @@
     "cpi": 337.48,
     "core_cpi": 339.9,
     "pmi": 97.0,
-    "usdtwd": 32.99,
-    "usdjpy": 160.72,
-    "usdcny": 6.67,
-    "oil": 84.21,
-    "gold": 3794.6,
-    "dxy": 104.94
+    "usdtwd": 32.94,
+    "usdjpy": 160.56,
+    "usdcny": 6.66,
+    "oil": 81.89,
+    "gold": 3803.7,
+    "dxy": 104.84
   },
   "history": {
     "fed_rate": {
@@ -7842,22 +7842,16 @@
   },
   "news": [
     {
-      "title": "Fed利率走向撲朔迷離！投資人升息、降息兩頭都防| 全球財經| 全球 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3elA3aGtxYmFORzRiTFVSSV9jaDF6UzBucmR0azJFMEpDZko2ZTl2Z2Zzd2pXNzA3WlJheGFBSHVubnVNb2tXQ2hxc0M3YmRu?oc=5",
-      "published": "Mon, 07 Dec 2026 04:54:16 GMT",
-      "source": "UDN"
-    },
-    {
-      "title": "MoneyDJ新聞 2026-12-07 10:57:48 郭妍希 發佈 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc3hUTmtvV0pURzNwRUhZY2NTWDNMWnFFY2ctQWtOdGVnWEY2dmYyQ1hYX0dsaE1BRVZWVDd4RlFSZTRUWWd1RG9QejlhM3BZV1FMZTdUaHZ4ampKZmZabXJDc0l3M3dWSm02TkVNby1VdXRSMHJQd002VzR3WlN5eEx5UjdwNHlFQVR0RVJhVjctcE0?oc=5",
-      "published": "Mon, 07 Dec 2026 03:01:27 GMT",
+      "title": "《美債》Fed利率決策倒數 10年債殖利率快跌破5% - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONWFmcFgxRFp6WVRObFFaVWMzVEtCZHRiX2UzWThybFUxcl9ZczhQX3VjUFVaS3NNZU1MeS0zeEIwZGk0WF9JQVZtVWpsOXkwY2FDbzRJLXZWdV9PWm82Z2VrOURfZnR3X01QMjdtWTVXalU2QmszRDRjZ09rVzhKMWpxQVZUNEVrQ2RVQU1YbndtUQ?oc=5",
+      "published": "Mon, 07 Dec 2026 22:53:00 GMT",
       "source": "MoneyDJ"
     },
     {
-      "title": "美國就業數據爆冷、美元轉弱，韓元兌美元匯率一度下探1,310韓元中段 - BigGo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RdTc0NmlyQ0dQQWFydkdicWxyb0ctNVB4Q3NqTHhOaUlJYlFSQmdSeUxCSDI2cDUzNGxBSTdKdWlnbHhHeFNFSmx0YWZJcTNSZlNoYVR4NnRZaDUyQS12SVRhZGZhMzNYUTQ3QVEtMVU0emFRbmZpS3V3?oc=5",
-      "published": "Mon, 07 Dec 2026 00:05:00 GMT",
-      "source": "BigGo 財經"
+      "title": "高盛詳解2027年美聯儲利率路徑：3月最後一次加息，11月啓 - 群益期貨",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZFVMRkNfa0UweE1SdWdxbjlzYjQ0a1htZWJfZ1dIRmVlcDdoMXVCLTlnLXpjYm9ZWG5NZXg5cFJ5SFVGaG9mU21BRFVDSDNaLXNtLUx3TExxZExWU3NDUUFSMHJ0VnpGb19adnlFM1BtQjNxQjROSC1UQ1AyTGVhbjZsTVlqd0s5QXZFVWNSSQ?oc=5",
+      "published": "Tue, 08 Dec 2026 06:18:03 GMT",
+      "source": "群益期貨"
     },
     {
       "title": "央行外匯局長蔡烱民看美元指數 差不多到頂了 - UDN",
@@ -7866,16 +7860,22 @@
       "source": "UDN"
     },
     {
-      "title": "加拿大學者預言2027年大宗商品大行情！黃金、白銀、原油首季有望同步飆漲 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BaWx3SjYtUlpXeEI2ZDMwT2lMZlJXZFhoSHI1X2hlTXQ3aTlWdGd0RnZ1MWh4TDNJaGpudVY4RTJrYXg1VzhMTE5qVGcxYkU?oc=5",
-      "published": "Sun, 06 Dec 2026 11:10:02 GMT",
-      "source": "鉅亨網"
+      "title": "市場避險情緒升溫 美元指數徘徊21個月高點 | 民視新聞網 - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LcWEtVFZId3hiRUZERWNCa3RqQV9IQU9QQWt2ZVBQbW8wQkRqNmZrZFQyV2ZqLTkyZ2pQeFNxRXZndExwSjZPQkVNcE9SeXMzSkhJZ3dR?oc=5",
+      "published": "Tue, 08 Dec 2026 09:02:26 GMT",
+      "source": "LINE TODAY"
     },
     {
-      "title": "荷姆茲又傳油輪觸雷！布蘭特原油再登95美元金價承壓續弱- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPel91V05WRTJoRW5PUExVZEZianlOTGRIYUY1NTNlT1ZsVWp1N3E5NzdwaVBoUlJYWHJFR29RaDB6MFhOUWUtZjdLdUp1Nkd6UlY3aGI2Y2FfNExsS0FneUtETmk2S3ZfM1pfa0kxakdwTXk4bE9UQko4dUdhemlTSFR0eHEzakc0WU84ZkpwaEJRZw?oc=5",
-      "published": "Wed, 02 Dec 2026 09:04:00 GMT",
-      "source": "MoneyDJ"
+      "title": "【財經縱覽】：WTI原油三連跌、黃金爭奪3800！納指挫1.49%，輝達四連跌、特斯拉挫逾10% - Mitrade",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53VFVUU0tiM2huUld4WjlnX3E1a0hBNEM2N3I1QWpiQ2hKaE9uNnkwc3BSTnNWdUJJUjRzT1lMVkxqNGQ2U01GZFV5ZmlxRnZqTnhlV0RKbHkxSlhjR0NfbHdHVU0tWDBuaVYyc19rcGl2WGdGcUhlUmlUcGZFYXM?oc=5",
+      "published": "Tue, 08 Dec 2026 00:43:04 GMT",
+      "source": "Mitrade"
+    },
+    {
+      "title": "加拿大學者預言2027年大宗商品大行情！黃金、白銀、原油首季有望同步飆漲 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45LW15OU80blRFLUVkYmlPRWRSWHlIT3VFZmFIZUdTOElwRnNYeHpnTmVIVFFoRVNPTURTXzZQRXNleVZocjA1UGVLNA?oc=5",
+      "published": "Sun, 06 Dec 2026 11:10:02 GMT",
+      "source": "鉅亨網"
     }
   ]
 }
