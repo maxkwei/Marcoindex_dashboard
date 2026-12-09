@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 10:09:24 (UTC)",
+  "updated_at": "2026-12-09 10:09:02 (UTC)",
   "latest_macro": {
     "fed_rate": 3.89,
     "us10y_yield": 4.93,
@@ -7,12 +7,12 @@
     "cpi": 337.48,
     "core_cpi": 339.9,
     "pmi": 97.0,
-    "usdtwd": 32.94,
-    "usdjpy": 160.56,
+    "usdtwd": 33.01,
+    "usdjpy": 161.23,
     "usdcny": 6.66,
-    "oil": 81.89,
-    "gold": 3803.7,
-    "dxy": 104.84
+    "oil": 82.1,
+    "gold": 3806.5,
+    "dxy": 104.75
   },
   "history": {
     "fed_rate": {
@@ -4576,7 +4576,7 @@
         31.67,
         31.85,
         32.59,
-        32.87
+        32.92
       ]
     },
     "usdjpy": {
@@ -5228,7 +5228,7 @@
         159.74,
         157.25,
         157.47,
-        159.28
+        159.74
       ]
     },
     "usdcny": {
@@ -5880,7 +5880,7 @@
         6.72,
         6.7,
         6.65,
-        6.66
+        6.65
       ]
     },
     "oil": {
@@ -7842,16 +7842,16 @@
   },
   "news": [
     {
-      "title": "《美債》Fed利率決策倒數 10年債殖利率快跌破5% - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONWFmcFgxRFp6WVRObFFaVWMzVEtCZHRiX2UzWThybFUxcl9ZczhQX3VjUFVaS3NNZU1MeS0zeEIwZGk0WF9JQVZtVWpsOXkwY2FDbzRJLXZWdV9PWm82Z2VrOURfZnR3X01QMjdtWTVXalU2QmszRDRjZ09rVzhKMWpxQVZUNEVrQ2RVQU1YbndtUQ?oc=5",
-      "published": "Mon, 07 Dec 2026 22:53:00 GMT",
-      "source": "MoneyDJ"
+      "title": "美債殖利率走高、聯準會利率決議在即 亞洲股市普遍回檔；中國11月CPI降至0.6%、PPI仍高 - 美股放大鏡",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONXk5TnVSRmMwNjBjNF9lTXQ2SHhzamx4U1ZUanBCQ2hwT2g0S1dSV1J2T3FQU2x5NjNVaFJGRTRPdnRxU25iaW15VWoxWWdpS1o3MHd1ZDJqd3FUTWxrb182Y3ptY2MtMV9wVUk1d0VKUVp5TEJ1ZDh0N1BLTG5ncVJ1SnZaRVhNVmhPeHdKcTFXUlpT?oc=5",
+      "published": "Wed, 09 Dec 2026 08:33:55 GMT",
+      "source": "美股放大鏡"
     },
     {
-      "title": "高盛詳解2027年美聯儲利率路徑：3月最後一次加息，11月啓 - 群益期貨",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZFVMRkNfa0UweE1SdWdxbjlzYjQ0a1htZWJfZ1dIRmVlcDdoMXVCLTlnLXpjYm9ZWG5NZXg5cFJ5SFVGaG9mU21BRFVDSDNaLXNtLUx3TExxZExWU3NDUUFSMHJ0VnpGb19adnlFM1BtQjNxQjROSC1UQ1AyTGVhbjZsTVlqd0s5QXZFVWNSSQ?oc=5",
-      "published": "Tue, 08 Dec 2026 06:18:03 GMT",
-      "source": "群益期貨"
+      "title": "《美債》Fed升息1碼懸念低 10年債殖利率破5% - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmxjT3hnZ29XVzVndzkyaXo2bUdFRlFkOXh2ZE1EcmVaS1BGbWM5aWw4d1FtaC1oQ1NqTmtQODlmU3BqOC1zXzZTRWdoNXdxQzhuanpXU1RnOS0tMHNpeG9peUlNNVM3cm13bXd0elNIV3RpUklsSlR3dzltRnJfMXk5b3FUS0hnZ29MTUtJYlY5Zw?oc=5",
+      "published": "Tue, 08 Dec 2026 23:04:00 GMT",
+      "source": "MoneyDJ"
     },
     {
       "title": "央行外匯局長蔡烱民看美元指數 差不多到頂了 - UDN",
@@ -7860,10 +7860,10 @@
       "source": "UDN"
     },
     {
-      "title": "市場避險情緒升溫 美元指數徘徊21個月高點 | 民視新聞網 - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LcWEtVFZId3hiRUZERWNCa3RqQV9IQU9QQWt2ZVBQbW8wQkRqNmZrZFQyV2ZqLTkyZ2pQeFNxRXZndExwSjZPQkVNcE9SeXMzSkhJZ3dR?oc=5",
-      "published": "Tue, 08 Dec 2026 09:02:26 GMT",
-      "source": "LINE TODAY"
+      "title": "〈紐約匯市〉美元徘徊21個月高點 市場等待Fed升息 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYTTJXcEVMa2pJdDhTQjBYSjc5ekJRODhIejNDMUlsVTQ1QzBqdTF1a09xMzJpOEZyb3AtVjdKZUpzaHBCWWJmMU5RN0dFV1k?oc=5",
+      "published": "Tue, 08 Dec 2026 21:56:56 GMT",
+      "source": "鉅亨網"
     },
     {
       "title": "【財經縱覽】：WTI原油三連跌、黃金爭奪3800！納指挫1.49%，輝達四連跌、特斯拉挫逾10% - Mitrade",
@@ -7873,7 +7873,7 @@
     },
     {
       "title": "加拿大學者預言2027年大宗商品大行情！黃金、白銀、原油首季有望同步飆漲 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45LW15OU80blRFLUVkYmlPRWRSWHlIT3VFZmFIZUdTOElwRnNYeHpnTmVIVFFoRVNPTURTXzZQRXNleVZocjA1UGVLNA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BaWx3SjYtUlpXeEI2ZDMwT2lMZlJXZFhoSHI1X2hlTXQ3aTlWdGd0RnZ1MWh4TDNJaGpudVY4RTJrYXg1VzhMTE5qVGcxYkU?oc=5",
       "published": "Sun, 06 Dec 2026 11:10:02 GMT",
       "source": "鉅亨網"
     }
