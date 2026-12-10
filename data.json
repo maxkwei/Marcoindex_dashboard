@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 10:09:02 (UTC)",
+  "updated_at": "2026-12-10 13:29:40 (UTC)",
   "latest_macro": {
     "fed_rate": 3.89,
     "us10y_yield": 4.93,
@@ -7,12 +7,12 @@
     "cpi": 337.48,
     "core_cpi": 339.9,
     "pmi": 97.0,
-    "usdtwd": 33.01,
-    "usdjpy": 161.23,
+    "usdtwd": 33.03,
+    "usdjpy": 161.14,
     "usdcny": 6.66,
-    "oil": 82.1,
-    "gold": 3806.5,
-    "dxy": 104.75
+    "oil": 83.0,
+    "gold": 3819.1,
+    "dxy": 104.88
   },
   "history": {
     "fed_rate": {
@@ -7842,28 +7842,28 @@
   },
   "news": [
     {
-      "title": "美債殖利率走高、聯準會利率決議在即 亞洲股市普遍回檔；中國11月CPI降至0.6%、PPI仍高 - 美股放大鏡",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONXk5TnVSRmMwNjBjNF9lTXQ2SHhzamx4U1ZUanBCQ2hwT2g0S1dSV1J2T3FQU2x5NjNVaFJGRTRPdnRxU25iaW15VWoxWWdpS1o3MHd1ZDJqd3FUTWxrb182Y3ptY2MtMV9wVUk1d0VKUVp5TEJ1ZDh0N1BLTG5ncVJ1SnZaRVhNVmhPeHdKcTFXUlpT?oc=5",
-      "published": "Wed, 09 Dec 2026 08:33:55 GMT",
-      "source": "美股放大鏡"
+      "title": "美國聯準會 12 月確定升息 1 碼！10 年期、30 年期債券殖利率都超過 5%，投資人該買進嗎？ 該注意什麼？讓我來跟大家分享一下吧！ - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxPVHFWQ28zM2dYcmNtdm1rOFhXTVQ2dEVCeXJNNWRsTmhJQU0wQ1pmUm9MOG5RM29oanNGNHY0akpLOFkzQ2xTcF94RWNwVW9mSDVXLXJHTkhfeUUyTU1VbkZ3RWkxcjItbDNmc29TV1VUWGFoc1ROOUgzeXZ1cmprT1d1NkQ2RHZzUHNablRLR3luZlVWVjNwMFFmbUxibkNzQ1Q3Z0cxRHhqQmZ5NVBYaGJONUlCMzBSWlNudEtlcURKLWpZMW5oWHhnMTY5MnZocGdlSnl5NkVNTnJvQVdBTGNJaGhhNmZUdnpiU2pJbjk2NDV5X3B3Y1U3cFpVRXZxMmgwZkQxVG91M192YXZRVHhqOXNBU1I0eE82SFAzczNudG1ZamJ4WXNjTU03QzRZZ3pyVWZDOFh4T0F2clpLaU5VVVdDOXplMVZQQVlpdHc2QS04b0t4R2R1YWtiZGlKSWYtZXVRM3Y4YkxYSVdQR1ByTGlvZGdSMnc3U1dKUUhmUTJPcHhza1o4UFpWc1B4VmU3ZTBsNmMtV1VLbkNTb3ZHTFVfLVFGWXYxWmlBTEN6a0d4WTVhdzdvNVY5SjFWWDBfQ3dUekZLQ1NoYTBfZm10aWxIT285eVEtaTQ0SlRNNnJEdmhpSDNINFc4cjhZaWNwNXJURHg1Zy1SV0Fadm1CQWxOMklSNUU2Vk5ZSW51X2ZIMXFXb19uNHFFeEJOdFlVNmRRZThveEw5RF9FOU5NbVhBNzBkckZBRFlSLTlIS1VQS2VGWE5oVUNYZDA4QUotSE1ZZ3BNZWQxbzhOWUdPQndqdkdkblV2bXVBMzRLaU1tWkJVdTA2NjB0b2FieWpLQnAzN25zT2JHbWgtaFpSNnFsdDlCTkVkVzNjYkZFbVB5RzRUQUdB?oc=5",
+      "published": "Thu, 10 Dec 2026 03:43:52 GMT",
+      "source": "Facebook"
     },
     {
-      "title": "《美債》Fed升息1碼懸念低 10年債殖利率破5% - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmxjT3hnZ29XVzVndzkyaXo2bUdFRlFkOXh2ZE1EcmVaS1BGbWM5aWw4d1FtaC1oQ1NqTmtQODlmU3BqOC1zXzZTRWdoNXdxQzhuanpXU1RnOS0tMHNpeG9peUlNNVM3cm13bXd0elNIV3RpUklsSlR3dzltRnJfMXk5b3FUS0hnZ29MTUtJYlY5Zw?oc=5",
-      "published": "Tue, 08 Dec 2026 23:04:00 GMT",
-      "source": "MoneyDJ"
+      "title": "聯準會升息一碼 國泰世華銀定調「短鷹長鴿」 - 財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzaFN0Vmh1ZHF0QXZ4eHJvZC14YmlyMWZwUEhaalhTeXBjN0JxZEVuVzBmMHQzcGN3NnVEOTVnV3g1U2piSFJqbjBMRWlwMkpUSXdPMGlkMEhwWHEwaTF5Vkp3bFZBUGVoMTk4cjdaTmx3OEZxejNjU1dWYw?oc=5",
+      "published": "Thu, 10 Dec 2026 09:53:19 GMT",
+      "source": "財訊"
     },
     {
-      "title": "央行外匯局長蔡烱民看美元指數 差不多到頂了 - UDN",
+      "title": "聯準會鷹派升息美元卻走弱 新台幣兌韓元匯率在1320韓元關卡震盪 - BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NNWcyb0J3TnloZDNWOUhHZG5DVEh4Ml9JR21Sc0NGbkJqb19MNWFyRjBfMXhQcTlVVkZvVXFMWTlxSVY0Mnk0ODVsVjRpQ0stZEFQU0R1cEs2WVFpQXcxTjZ5a3pfcmRGVExyU3BvUTJKaXFOSGJDVFBB?oc=5",
+      "published": "Wed, 09 Dec 2026 23:55:00 GMT",
+      "source": "BigGo 財經"
+    },
+    {
+      "title": "央行外匯局長蔡烱民看美元指數 差不多到頂了 - udn",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNRDYzaHF1Mkh4Z2dfaENTVlhkSDVuTGFPd3JsS3hnSFkzeHlhbkNtLVNRN1huT3oxOTRjSDNoQl82cjMwZ1Z1WkxHNVVOaDZj0gFWQVVfeXFMT1NudVJMZUdaT1VVWUVNaERWa2pzZ2psa2MxLVZ2NzVJWW1yNHdnVDVWN1lDd3V2Q1ltRHV5dlVKelgzNmlOVDMtSHlrNDVPUG5SeUlYc3c?oc=5",
       "published": "Fri, 04 Dec 2026 19:00:07 GMT",
-      "source": "UDN"
-    },
-    {
-      "title": "〈紐約匯市〉美元徘徊21個月高點 市場等待Fed升息 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYTTJXcEVMa2pJdDhTQjBYSjc5ekJRODhIejNDMUlsVTQ1QzBqdTF1a09xMzJpOEZyb3AtVjdKZUpzaHBCWWJmMU5RN0dFV1k?oc=5",
-      "published": "Tue, 08 Dec 2026 21:56:56 GMT",
-      "source": "鉅亨網"
+      "source": "udn"
     },
     {
       "title": "【財經縱覽】：WTI原油三連跌、黃金爭奪3800！納指挫1.49%，輝達四連跌、特斯拉挫逾10% - Mitrade",
