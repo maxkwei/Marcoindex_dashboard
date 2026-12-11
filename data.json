@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-10 13:29:40 (UTC)",
+  "updated_at": "2026-12-11 14:02:22 (UTC)",
   "latest_macro": {
     "fed_rate": 3.89,
     "us10y_yield": 4.93,
     "us20y_yield": 5.35,
-    "cpi": 337.48,
-    "core_cpi": 339.9,
+    "cpi": 337.2,
+    "core_cpi": 340.73,
     "pmi": 97.0,
-    "usdtwd": 33.03,
-    "usdjpy": 161.14,
-    "usdcny": 6.66,
-    "oil": 83.0,
-    "gold": 3819.1,
-    "dxy": 104.88
+    "usdtwd": 33.06,
+    "usdjpy": 161.18,
+    "usdcny": 6.67,
+    "oil": 77.66,
+    "gold": 3745.5,
+    "dxy": 105.26
   },
   "history": {
     "fed_rate": {
@@ -2620,7 +2620,7 @@
         334.13,
         336.3,
         337.48,
-        337.48
+        337.2
       ]
     },
     "core_cpi": {
@@ -3272,7 +3272,7 @@
         337.76,
         338.9,
         339.9,
-        339.9
+        340.73
       ]
     },
     "pmi": {
@@ -7842,40 +7842,16 @@
   },
   "news": [
     {
-      "title": "美國聯準會 12 月確定升息 1 碼！10 年期、30 年期債券殖利率都超過 5%，投資人該買進嗎？ 該注意什麼？讓我來跟大家分享一下吧！ - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxPVHFWQ28zM2dYcmNtdm1rOFhXTVQ2dEVCeXJNNWRsTmhJQU0wQ1pmUm9MOG5RM29oanNGNHY0akpLOFkzQ2xTcF94RWNwVW9mSDVXLXJHTkhfeUUyTU1VbkZ3RWkxcjItbDNmc29TV1VUWGFoc1ROOUgzeXZ1cmprT1d1NkQ2RHZzUHNablRLR3luZlVWVjNwMFFmbUxibkNzQ1Q3Z0cxRHhqQmZ5NVBYaGJONUlCMzBSWlNudEtlcURKLWpZMW5oWHhnMTY5MnZocGdlSnl5NkVNTnJvQVdBTGNJaGhhNmZUdnpiU2pJbjk2NDV5X3B3Y1U3cFpVRXZxMmgwZkQxVG91M192YXZRVHhqOXNBU1I0eE82SFAzczNudG1ZamJ4WXNjTU03QzRZZ3pyVWZDOFh4T0F2clpLaU5VVVdDOXplMVZQQVlpdHc2QS04b0t4R2R1YWtiZGlKSWYtZXVRM3Y4YkxYSVdQR1ByTGlvZGdSMnc3U1dKUUhmUTJPcHhza1o4UFpWc1B4VmU3ZTBsNmMtV1VLbkNTb3ZHTFVfLVFGWXYxWmlBTEN6a0d4WTVhdzdvNVY5SjFWWDBfQ3dUekZLQ1NoYTBfZm10aWxIT285eVEtaTQ0SlRNNnJEdmhpSDNINFc4cjhZaWNwNXJURHg1Zy1SV0Fadm1CQWxOMklSNUU2Vk5ZSW51X2ZIMXFXb19uNHFFeEJOdFlVNmRRZThveEw5RF9FOU5NbVhBNzBkckZBRFlSLTlIS1VQS2VGWE5oVUNYZDA4QUotSE1ZZ3BNZWQxbzhOWUdPQndqdkdkblV2bXVBMzRLaU1tWkJVdTA2NjB0b2FieWpLQnAzN25zT2JHbWgtaFpSNnFsdDlCTkVkVzNjYkZFbVB5RzRUQUdB?oc=5",
-      "published": "Thu, 10 Dec 2026 03:43:52 GMT",
-      "source": "Facebook"
+      "title": "Fed鷹派升息、科技股暴跌帶動避險買盤！美債需求增 可望連三日上漲 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxORjNvNEE2YURnZ1lHZ1psajEya0hNNWZqYnVqX21KQmVhamZPS1JnRmhlZzNPNHpSYnREakxqVnZNSDFtcVdUZ1pmZEtYQ294NnRER0NLSUJTbm1MaWlJSEJOYWliaDdTckpBUGZ1S2F2SXJfRHZaLXFtX0lqbDFrVmJSM3BKVHB2YjVwVFd3LWk4RDdsdFJ4TzRHam9ELUp3RWRkTzJKQkE1OHVGd0E5UmlsYlRNZXhWdmhCMDlpZm5zcE9HQ01Ick9HY3BZcHhjNlVwNzdPLWFVZTBhb3Q5Qm9wbFRxZGFldXlKbFN2TjJJUThrblItM3ZZcTdyLWJJanR4M2NZWFhlVG92b3F2SnoxWGd2NEozOHpBVFVmakxBX19LdkRST1JTeVExb19HLUdrUDJKUnNNUnItOXYyQW9vWWQ5azI1ZXJHZkktTmdUTnJCa0tnUzh4TjZXX3ZHZ1p3djNQSkpyWVh3STNMYnZuZGRqaDROOHBpYlNlTkt4UkNaSmd4QXRaOGppbVBzejdDbTA5eHA5SVk2cmV2WGFlT2MyYk0?oc=5",
+      "published": "Fri, 11 Dec 2026 09:00:09 GMT",
+      "source": "Yahoo股市"
     },
     {
-      "title": "聯準會升息一碼 國泰世華銀定調「短鷹長鴿」 - 財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzaFN0Vmh1ZHF0QXZ4eHJvZC14YmlyMWZwUEhaalhTeXBjN0JxZEVuVzBmMHQzcGN3NnVEOTVnV3g1U2piSFJqbjBMRWlwMkpUSXdPMGlkMEhwWHEwaTF5Vkp3bFZBUGVoMTk4cjdaTmx3OEZxejNjU1dWYw?oc=5",
-      "published": "Thu, 10 Dec 2026 09:53:19 GMT",
-      "source": "財訊"
-    },
-    {
-      "title": "聯準會鷹派升息美元卻走弱 新台幣兌韓元匯率在1320韓元關卡震盪 - BigGo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NNWcyb0J3TnloZDNWOUhHZG5DVEh4Ml9JR21Sc0NGbkJqb19MNWFyRjBfMXhQcTlVVkZvVXFMWTlxSVY0Mnk0ODVsVjRpQ0stZEFQU0R1cEs2WVFpQXcxTjZ5a3pfcmRGVExyU3BvUTJKaXFOSGJDVFBB?oc=5",
-      "published": "Wed, 09 Dec 2026 23:55:00 GMT",
-      "source": "BigGo 財經"
-    },
-    {
-      "title": "央行外匯局長蔡烱民看美元指數 差不多到頂了 - udn",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNRDYzaHF1Mkh4Z2dfaENTVlhkSDVuTGFPd3JsS3hnSFkzeHlhbkNtLVNRN1huT3oxOTRjSDNoQl82cjMwZ1Z1WkxHNVVOaDZj0gFWQVVfeXFMT1NudVJMZUdaT1VVWUVNaERWa2pzZ2psa2MxLVZ2NzVJWW1yNHdnVDVWN1lDd3V2Q1ltRHV5dlVKelgzNmlOVDMtSHlrNDVPUG5SeUlYc3c?oc=5",
-      "published": "Fri, 04 Dec 2026 19:00:07 GMT",
-      "source": "udn"
-    },
-    {
-      "title": "【財經縱覽】：WTI原油三連跌、黃金爭奪3800！納指挫1.49%，輝達四連跌、特斯拉挫逾10% - Mitrade",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53VFVUU0tiM2huUld4WjlnX3E1a0hBNEM2N3I1QWpiQ2hKaE9uNnkwc3BSTnNWdUJJUjRzT1lMVkxqNGQ2U01GZFV5ZmlxRnZqTnhlV0RKbHkxSlhjR0NfbHdHVU0tWDBuaVYyc19rcGl2WGdGcUhlUmlUcGZFYXM?oc=5",
-      "published": "Tue, 08 Dec 2026 00:43:04 GMT",
-      "source": "Mitrade"
-    },
-    {
-      "title": "加拿大學者預言2027年大宗商品大行情！黃金、白銀、原油首季有望同步飆漲 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BaWx3SjYtUlpXeEI2ZDMwT2lMZlJXZFhoSHI1X2hlTXQ3aTlWdGd0RnZ1MWh4TDNJaGpudVY4RTJrYXg1VzhMTE5qVGcxYkU?oc=5",
-      "published": "Sun, 06 Dec 2026 11:10:02 GMT",
-      "source": "鉅亨網"
+      "title": "市場快訊｜升息還沒完？美股在跌甚麼？ - 鉅亨買基金",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGpINUhYXy0yUU1PdXZHOVNBc0lmVVNLcXpvQ1BEOV9fNHhwRlhqUUdEV0tsQXA2QVdkUXFPN01TblVHMUx5azZwUndoSG1MLWlXTGIzVnRKWkhjWkZMZDdqNzByVTRmWGstWUk2ZHBwZTk1OHU5NXRWZlVrNzlwV2dTMEN2LUVlaUUtcWhONG1sdUZmM2xQQzZB?oc=5",
+      "published": "Fri, 11 Dec 2026 02:19:16 GMT",
+      "source": "鉅亨買基金"
     }
   ]
 }
