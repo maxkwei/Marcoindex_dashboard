@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 14:02:22 (UTC)",
+  "updated_at": "2026-12-12 14:00:07 (UTC)",
   "latest_macro": {
     "fed_rate": 3.89,
     "us10y_yield": 4.93,
@@ -7,12 +7,12 @@
     "cpi": 337.2,
     "core_cpi": 340.73,
     "pmi": 97.0,
-    "usdtwd": 33.06,
-    "usdjpy": 161.18,
-    "usdcny": 6.67,
-    "oil": 77.66,
-    "gold": 3745.5,
-    "dxy": 105.26
+    "usdtwd": 33.04,
+    "usdjpy": 161.56,
+    "usdcny": 6.68,
+    "oil": 77.2,
+    "gold": 3743.7,
+    "dxy": 105.51
   },
   "history": {
     "fed_rate": {
@@ -7842,16 +7842,40 @@
   },
   "news": [
     {
-      "title": "Fed鷹派升息、科技股暴跌帶動避險買盤！美債需求增 可望連三日上漲 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxORjNvNEE2YURnZ1lHZ1psajEya0hNNWZqYnVqX21KQmVhamZPS1JnRmhlZzNPNHpSYnREakxqVnZNSDFtcVdUZ1pmZEtYQ294NnRER0NLSUJTbm1MaWlJSEJOYWliaDdTckpBUGZ1S2F2SXJfRHZaLXFtX0lqbDFrVmJSM3BKVHB2YjVwVFd3LWk4RDdsdFJ4TzRHam9ELUp3RWRkTzJKQkE1OHVGd0E5UmlsYlRNZXhWdmhCMDlpZm5zcE9HQ01Ick9HY3BZcHhjNlVwNzdPLWFVZTBhb3Q5Qm9wbFRxZGFldXlKbFN2TjJJUThrblItM3ZZcTdyLWJJanR4M2NZWFhlVG92b3F2SnoxWGd2NEozOHpBVFVmakxBX19LdkRST1JTeVExb19HLUdrUDJKUnNNUnItOXYyQW9vWWQ5azI1ZXJHZkktTmdUTnJCa0tnUzh4TjZXX3ZHZ1p3djNQSkpyWVh3STNMYnZuZGRqaDROOHBpYlNlTkt4UkNaSmd4QXRaOGppbVBzejdDbTA5eHA5SVk2cmV2WGFlT2MyYk0?oc=5",
-      "published": "Fri, 11 Dec 2026 09:00:09 GMT",
-      "source": "Yahoo股市"
+      "title": "美國CPI超預期會怎樣？Fed1月會升息嗎？對美股、美元、美債、黃金影響一次搞懂｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNLVZWN1FNNTVMMjJVY3NpSlVYT0xHMkkySmw0S0lCanNjNWs4X2ZyZVZWTEhEYXJKX1NOU0xGVW1hVUdadEkzdTJMWHpaZTNUU0xhRm1CMlNXdVBPcy1md1N3NHV2c1NfNlVfQXNqTldndElNbDBTek9GdmM1M3hEd3JkX09sRUtPWmVheVhnRnpvQUIyTnF2Q2VKUWZyMHh6NWNpZktBcmQtNGNmZFl2cGVsWXp6U3c2V3ZveFR2U1FVMjJBT1VaeHFyVjlvUk91Sm1zWmN3U2czWkZ3eWxkVWc0R3ZEY0RLeFI5Tld5Rmp1RWc4Mi1rNE1HX0dpb3F0RGZXMDJRVGtmajRqRkNYUERWYW5ralpRNjJKLTdlb3d4U0lVZUZFajZGYUxGNHA5MFNaTU1IUTE1UnpPbUttOHBscXhFamY0QWZEWDJ2ZHltRjR3a1ItbU5ieHhRYmpfeWxuWE52QmgwTFI2WDRJLVBNMExjaVNTSTZ0WDZpaE1KcXVPRWxYc19UVjJjNVE0MkZ1aUJuczJydkVVZ0UwUGFwRnJoOU1va2VYcEN5ZGpPRkZKVko5c2dDc2tmQWdGRFBGYjBFR21lcTlSbDVwZnZadDZac0ZZdF9j?oc=5",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "source": "永豐金證券"
     },
     {
-      "title": "市場快訊｜升息還沒完？美股在跌甚麼？ - 鉅亨買基金",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGpINUhYXy0yUU1PdXZHOVNBc0lmVVNLcXpvQ1BEOV9fNHhwRlhqUUdEV0tsQXA2QVdkUXFPN01TblVHMUx5azZwUndoSG1MLWlXTGIzVnRKWkhjWkZMZDdqNzByVTRmWGstWUk2ZHBwZTk1OHU5NXRWZlVrNzlwV2dTMEN2LUVlaUUtcWhONG1sdUZmM2xQQzZB?oc=5",
-      "published": "Fri, 11 Dec 2026 02:19:16 GMT",
-      "source": "鉅亨買基金"
+      "title": "川普要求降息遭Fed沃勒無視！警告：過早降息恐推高美債殖利率、反增借貸成本 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYbURUMUdXNFBhNElWNHhhellOLXhvb1JUQ2FWeDRUc0E1TTNPcEI3MnIyaVpvZWRxTk9HY1A5T19kcGV4NzR2amM1N0lNQWM?oc=5",
+      "published": "Sat, 12 Dec 2026 05:10:09 GMT",
+      "source": "鉅亨網"
+    },
+    {
+      "title": "新台幣33元關卡有撐？林啟超：再貶空間有限 估明年美元前高後低｜新聞快訊｜豐雲學堂 - 永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04NWttcVBXUXBsdEtjVHpWbmRJc1hhdVZPd1AxamQ5Zjhfd2hBNmdEWU9mZktfak5RdTJ4bWdCWkd6X1FyVGVWMDltd3FxUVd2RXJUTC1fX01OUGVpR1NyUjd2ZEJBX3h5eWtHZVJ1NUdnc0FSR2c?oc=5",
+      "published": "Sun, 06 Dec 2026 17:52:00 GMT",
+      "source": "永豐金證券"
+    },
+    {
+      "title": "升息預期與避險需求支撐 美元對歐元邁向連八週上漲 - 民視財經網",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qS2Z1Uk9zc3paSm1CSFhCaGJoalc0akJPLUtNXzNRaDZGaVpNSjVaT1ExNVZGSXFPUlN6ZEEtNUJEQ2tVMmpydUVhQ3lXX1JGcllidkplRkFsR28tTW92N3BrRHA1dw?oc=5",
+      "published": "Fri, 11 Dec 2026 21:27:06 GMT",
+      "source": "民視財經網"
+    },
+    {
+      "title": "【今日要聞】原油價格創4個月新低！黃金價格重回3700美元 - Mitrade",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2OFVJdFd3TWZGWkVNb2pjbTdZX2l6aG9NWmhqbjRkbEU1MDZDRllKYXM3a3Y3aGRMTTdQbG81OXpMN0pJOVZBVnRoaFJNR1puWmVNZmRZNTlSdmFiMld6THBjR280QW1mOE9jMS1oSF82aU9BaTVR?oc=5",
+      "published": "Fri, 11 Dec 2026 11:01:58 GMT",
+      "source": "Mitrade"
+    },
+    {
+      "title": "荷姆茲又傳油輪觸雷！布蘭特原油再登95美元 金價承壓續弱 - 台視新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvY1FVOEdTN1pUdmZXRUJVZUlqRjE3WU1XRkcxYkpEZ1V1OFRSOUIxT0xFUHR2ZTRnandVa1gzcENsNzJMa0dIVUc1NzNlSElTdm1pUHhraw?oc=5",
+      "published": "Wed, 02 Dec 2026 07:20:20 GMT",
+      "source": "台視新聞網"
     }
   ]
 }
