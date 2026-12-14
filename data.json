@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 12:08:17 (UTC)",
+  "updated_at": "2026-12-14 12:57:48 (UTC)",
   "latest_macro": {
     "fed_rate": 3.89,
     "us10y_yield": 4.93,
@@ -8,11 +8,11 @@
     "core_cpi": 340.73,
     "pmi": 97.0,
     "usdtwd": 33.04,
-    "usdjpy": 161.56,
+    "usdjpy": 161.88,
     "usdcny": 6.68,
-    "oil": 77.2,
-    "gold": 3743.7,
-    "dxy": 105.51
+    "oil": 77.7,
+    "gold": 3729.3,
+    "dxy": 105.79
   },
   "history": {
     "fed_rate": {
@@ -7842,40 +7842,40 @@
   },
   "news": [
     {
-      "title": "【MM一週盤前】聯準會再度升息一碼、上調點陣圖，本週歐、日、台央行接力上場！ - MacroMicro",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPSnhBY0JfZVdFd0tuMUVJcWRlVGxjWnlDX2U2Z1Q3ZkxJbGRob2VLbXVGa2tYSFg5TGMzbGJ2WGVvcGV5WlFJNFBHWHRHcWxNaUQ2UnlXcGFzOENBZkhjZ2N6em1ZNjFlblFGak8zbk9HTW8tT2N0aHpCcHQwWWpyUkpOdEVVV2lORTZwQnN2WlhMQUJDMzI5bG9fdl8xblByTkpoMnF2R1R6dUNHc2hpZThzSHhvNFVMRVRhQkxGN3MtOXgydjB1eGVDQjhtMldTc3RmMEo5SkZkVzBCMTdCd21SM0RWc1FtWjlFbDZTY1V3NGNVclpMTllVMWl5MWlCZ1N6MzU3M0pOOVBNblB2RjFwRG5rd0hhUy1hbDFSZFNJUXg0X1Q2dg?oc=5",
-      "published": "Sun, 13 Dec 2026 10:21:33 GMT",
-      "source": "MacroMicro"
+      "title": "Fed恐犯錯？升息後美長債殖利率反降、曲線趨平- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWUtQaXM3dXJmWTFmZVFtT3RPdENBdlYwcG5XS1ZFYmh2WWJ2MGdzSkt2Zld6dnlNQkxTXy1QVHJRQW13SWFpSDhjbFdqTXpwXzMzUTMyaTEyTlh1TXdXcVVjNm44SEMyQVRIamZoYjUwRXVBUFdKX2o3Tm1GLUdyVXZLQXp2alA2VmxVWDdfXzVMZw?oc=5",
+      "published": "Sun, 13 Dec 2026 23:44:00 GMT",
+      "source": "MoneyDJ"
     },
     {
-      "title": "美國CPI超預期會怎樣？Fed1月會升息嗎？對美股、美元、美債、黃金影響一次搞懂｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNLVZWN1FNNTVMMjJVY3NpSlVYT0xHMkkySmw0S0lCanNjNWs4X2ZyZVZWTEhEYXJKX1NOU0xGVW1hVUdadEkzdTJMWHpaZTNUU0xhRm1CMlNXdVBPcy1md1N3NHV2c1NfNlVfQXNqTldndElNbDBTek9GdmM1M3hEd3JkX09sRUtPWmVheVhnRnpvQUIyTnF2Q2VKUWZyMHh6NWNpZktBcmQtNGNmZFl2cGVsWXp6U3c2V3ZveFR2U1FVMjJBT1VaeHFyVjlvUk91Sm1zWmN3U2czWkZ3eWxkVWc0R3ZEY0RLeFI5Tld5Rmp1RWc4Mi1rNE1HX0dpb3F0RGZXMDJRVGtmajRqRkNYUERWYW5ralpRNjJKLTdlb3d4U0lVZUZFajZGYUxGNHA5MFNaTU1IUTE1UnpPbUttOHBscXhFamY0QWZEWDJ2ZHltRjR3a1ItbU5ieHhRYmpfeWxuWE52QmgwTFI2WDRJLVBNMExjaVNTSTZ0WDZpaE1KcXVPRWxYc19UVjJjNVE0MkZ1aUJuczJydkVVZ0UwUGFwRnJoOU1va2VYcEN5ZGpPRkZKVko5c2dDc2tmQWdGRFBGYjBFR21lcTlSbDVwZnZadDZac0ZZdF9j?oc=5",
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "source": "永豐金證券"
+      "title": "Fed升息還沒完，2027年債券怎麼配？外資經理人點名「這2種債」-觀點新聞 - 商周財富網",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LeGFmbVd1UzZMTXFWZWpTY2RGcVI5a2ZkQnBrRFlYRVNVSTJSWkx6MVlVM3hXUW1SX2phTUgxUDhfOHVIWE9SV0YySFowQV9SWHg1WXNMM0xpaEFsQ3d0OXJXYXJIeHYwVEhYa2NUYjZKLU9nY3c?oc=5",
+      "published": "Mon, 14 Dec 2026 08:47:49 GMT",
+      "source": "商周財富網"
     },
     {
-      "title": "美元走強韓元照樣「一枝獨秀」…半導體打破匯率公式 - BigGo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3SEMyVUs1RVcyUThPWlBLYjdEdUpSSmVBbmtVYU4tSHdwdk42bi1aNmtjOHNNWkhDQTVyV3dUVTZXN0E3NUVXakw5cWc0U0MzNFhCcGlybC1VTVVsTU1fR0lPTXkxMmwyeWpKcDBfNUdaclpIU2t4WS1R?oc=5",
-      "published": "Sun, 13 Dec 2026 01:35:00 GMT",
+      "title": "美元走強下人民幣三大指數齊創新高，「去美元化」並非主因 - BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96RHZJY0pmeFlYcS1YNEpCQVB6VFBjcG9MOHpHOVB0M3hoVXE0bWlKcVRoNlZGYWsxRmZPYl9tUmlGcEhueXVBSVN4bG10cWcxMW9YUnFPTVlmb3BEb0M0SDBCbWFBNk1KSGRLQUZfU1RrTG1FOFBWc213?oc=5",
+      "published": "Mon, 14 Dec 2026 07:36:00 GMT",
       "source": "BigGo 財經"
     },
     {
-      "title": "央行外匯局長蔡烱民看美元指數 差不多到頂了 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aYmJ2bHNyb0NOTkNwTGozTFdodVVvanZ6SkJ0RXRkSlpPTTJVR0tDNU9ISWM5MVp4TGhEcFFKYTg2Y3hhbllzQjBNZmpDQlYwbGVPdmF0SmExd9IBX0FVX3lxTE5zTHEzc3FwblF5WFhackVRUWV5UWZzTFZaOVg5b1BKajZlZDdlTVRuRWE4VmZiUHJKTHVfOUM0ZnExNG95TE9hbGRteFVraFp3RHU4UHhFSmEwbUtrYl9r?oc=5",
-      "published": "Fri, 04 Dec 2026 19:00:07 GMT",
+      "title": "台北股匯不同調 美元指數105之上新台幣開貶 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WRV9ab1A0LWtwWF9tOC1TLU9WUjk4cFVlZndwTVRyRGZyQmw1MHlvMUFHZ2Rlb1ItRi1wWUpnNU1wX0RuTTcwU0RrdmlXY0pqVl8xaTI0VlNDUdIBX0FVX3lxTE9ZTS1DdUpPRHU5Z3o2UVVFSmk5YUttYUZTN2k0MXViZzZHSVFKaFNWNUpIOThlNFFhN3Nob1U3NUIyTl9LcUlQRkJjbHQ3WExpTDFzMzhtZ2VPYm5OMVVB?oc=5",
+      "published": "Mon, 14 Dec 2026 02:01:45 GMT",
       "source": "經濟日報"
+    },
+    {
+      "title": "【今日要聞】日幣匯率逼近162！原油價格反彈，黃金失守3700 - Mitrade",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tV0U0bW1PeXRScjhGbloweDdhUF9uSzAycEY0eUNESXNNTTBudU8yYmc5Y0YtUkVYbk0ycm5Vb2VuQTBESV9XQ25DZTh4YzNFRWlPM1lzb1NtTV9RZnJSU0JHNTc3bVdkZ1ZFeGFEMHpMSnhhYVpB?oc=5",
+      "published": "Mon, 14 Dec 2026 10:48:45 GMT",
+      "source": "Mitrade"
     },
     {
       "title": "【今日要聞】原油價格創4個月新低！黃金價格重回3700美元 - Mitrade",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2OFVJdFd3TWZGWkVNb2pjbTdZX2l6aG9NWmhqbjRkbEU1MDZDRllKYXM3a3Y3aGRMTTdQbG81OXpMN0pJOVZBVnRoaFJNR1puWmVNZmRZNTlSdmFiMld6THBjR280QW1mOE9jMS1oSF82aU9BaTVR?oc=5",
       "published": "Fri, 11 Dec 2026 11:01:58 GMT",
       "source": "Mitrade"
-    },
-    {
-      "title": "荷姆茲又傳油輪觸雷！布蘭特原油再登95美元金價承壓續弱- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPel91V05WRTJoRW5PUExVZEZianlOTGRIYUY1NTNlT1ZsVWp1N3E5NzdwaVBoUlJYWHJFR29RaDB6MFhOUWUtZjdLdUp1Nkd6UlY3aGI2Y2FfNExsS0FneUtETmk2S3ZfM1pfa0kxakdwTXk4bE9UQko4dUdhemlTSFR0eHEzakc0WU84ZkpwaEJRZw?oc=5",
-      "published": "Wed, 02 Dec 2026 09:04:00 GMT",
-      "source": "MoneyDJ"
     }
   ]
 }
