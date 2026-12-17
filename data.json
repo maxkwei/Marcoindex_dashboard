@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 11:17:27 (UTC)",
+  "updated_at": "2026-12-17 04:59:45 (UTC)",
   "latest_macro": {
     "fed_rate": 3.89,
     "us10y_yield": 4.93,
@@ -7,12 +7,12 @@
     "cpi": 337.2,
     "core_cpi": 340.73,
     "pmi": 102.0,
-    "usdtwd": 33.09,
+    "usdtwd": 33.05,
     "usdjpy": 162.1,
-    "usdcny": 6.7,
-    "oil": 76.88,
-    "gold": 3669.6,
-    "dxy": 106.3
+    "usdcny": 6.71,
+    "oil": 79.86,
+    "gold": 3698.2,
+    "dxy": 106.48
   },
   "history": {
     "fed_rate": {
@@ -7842,16 +7842,22 @@
   },
   "news": [
     {
-      "title": "《美債》避險需求蓋過升息疑慮殖利率續走低- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQTZLYUUyTEVkZzlwSUZzQlc5R0k1SHZDTFZ1M0p6UnJFeXpiaGNtQUVPWU1IUEVXQ25kVFVaV0xhQ0hHOHU2QVByaXduOGRxcHFrR0NQYnlUQTQwZGpXTlRWRmxUNzl1QV80dzEzUWgxQk4wUzFiVFFRZ1V5enZuSzN6NWt2UmRSUDFsUFJzMW45UQ?oc=5",
-      "published": "Tue, 15 Dec 2026 23:11:00 GMT",
+      "title": "《美債》經濟數據好壞參差殖利率止跌回升- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0dYTWpscng0bWVoMTBiNm9vd1FOeUNmLVBUWngzclVhZWNvVFlfam05T2hEVlBQX2VMZV8ydEdGMFlJTUVoOXY0WGVBOXlXNEowYzV6bjRIODgyRlUxb2ItSlJuYTFUdXh3clhDTFo5QkVXYVlNWnIzQ1lib2RJVUNPdVBuZUNjYlFjUG1HOGo2QQ?oc=5",
+      "published": "Wed, 16 Dec 2026 23:07:00 GMT",
       "source": "MoneyDJ"
     },
     {
-      "title": "交易員看好12月美債行情 巨額資金押注10年期殖利率將大幅回落 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DNDR0b0E2d0FmdU5qeVJWazVjYnFtZGhyWGtrQ0RzMTJaQ2JFX3ozajhyaU5XZWQ1NnZWREpMYXhqT1Bhbm9ZS3pHd09tUnM?oc=5",
-      "published": "Wed, 16 Dec 2026 05:40:03 GMT",
-      "source": "鉅亨網"
+      "title": "熬過6年虧損美債否極泰來！5%殖利率贏回投資人| 全球財經| 全球 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NWXFLMzY2VHcwd1FfQThEYjREOFBmR3lLU2oxT3c3OWJ1b0t2ckpueTJhTU1QRUYwemprWFY3NEE0bDh4LVlYNVZId3g4Z3Jl?oc=5",
+      "published": "Wed, 16 Dec 2026 15:05:16 GMT",
+      "source": "UDN"
+    },
+    {
+      "title": "外匯速報 - 近月美元指數(DXCON) 大漲0.87%，報106.303元 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92SFZITVNzZFZlX2FwbjdTYjlLQmRidHFYSDVtRWhyUHN2MVVqWDJrSmlENkIyQ2oxLWNtVFk1aXJ1T2d4dW9MdWU3WmVydzlUTUh3WUJ0WGtDeVRScW9hekFMZXk?oc=5",
+      "published": "Wed, 16 Dec 2026 20:30:23 GMT",
+      "source": "TradingView"
     },
     {
       "title": "美元指數逼近21個月高點，韓元兌美元匯率在1,324韓元附近震盪 - BigGo 財經",
@@ -7860,22 +7866,16 @@
       "source": "BigGo 財經"
     },
     {
-      "title": "美元指數逼近106！美元還會漲嗎？2026年底及2027年走勢預測 - TOP1markets",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb2pOZDg2eEhCMkxOOTBQQ1NWYVpjc2JRSDlqSUtEOWR3YlJYNW9BX1dWWEQ0MGhNeVhycG5CX2huSnZNbmtEZFJhSHBJeXdVWGhJNUpxRVI0YjR5TXdqeTlYSjR6Q3NfR24zRUlfYnBWOEZISjZvb1ZkdGUwM3NqS3FrSWVTV2JtNElvdg?oc=5",
-      "published": "Tue, 15 Dec 2026 10:05:54 GMT",
-      "source": "TOP1markets"
-    },
-    {
       "title": "【今日要聞】日幣匯率逼近162！原油價格反彈，黃金失守3700 - Mitrade",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tV0U0bW1PeXRScjhGbloweDdhUF9uSzAycEY0eUNESXNNTTBudU8yYmc5Y0YtUkVYbk0ycm5Vb2VuQTBESV9XQ25DZTh4YzNFRWlPM1lzb1NtTV9RZnJSU0JHNTc3bVdkZ1ZFeGFEMHpMSnhhYVpB?oc=5",
       "published": "Mon, 14 Dec 2026 10:48:45 GMT",
       "source": "Mitrade"
     },
     {
-      "title": "【今日要聞】原油價格創4個月新低！黃金價格重回3700美元 - Mitrade",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2OFVJdFd3TWZGWkVNb2pjbTdZX2l6aG9NWmhqbjRkbEU1MDZDRllKYXM3a3Y3aGRMTTdQbG81OXpMN0pJOVZBVnRoaFJNR1puWmVNZmRZNTlSdmFiMld6THBjR280QW1mOE9jMS1oSF82aU9BaTVR?oc=5",
-      "published": "Fri, 11 Dec 2026 11:01:58 GMT",
-      "source": "Mitrade"
+      "title": "加拿大學者預言2027年大宗商品大行情！黃金、白銀、原油首季有望同步飆漲 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BaWx3SjYtUlpXeEI2ZDMwT2lMZlJXZFhoSHI1X2hlTXQ3aTlWdGd0RnZ1MWh4TDNJaGpudVY4RTJrYXg1VzhMTE5qVGcxYkU?oc=5",
+      "published": "Sun, 06 Dec 2026 08:00:00 GMT",
+      "source": "鉅亨網"
     }
   ]
 }
