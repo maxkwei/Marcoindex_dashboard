@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 04:59:45 (UTC)",
+  "updated_at": "2026-12-18 04:23:57 (UTC)",
   "latest_macro": {
     "fed_rate": 3.89,
     "us10y_yield": 4.93,
@@ -7,12 +7,12 @@
     "cpi": 337.2,
     "core_cpi": 340.73,
     "pmi": 102.0,
-    "usdtwd": 33.05,
-    "usdjpy": 162.1,
-    "usdcny": 6.71,
-    "oil": 79.86,
-    "gold": 3698.2,
-    "dxy": 106.48
+    "usdtwd": 33.12,
+    "usdjpy": 161.09,
+    "usdcny": 6.7,
+    "oil": 80.65,
+    "gold": 3693.8,
+    "dxy": 105.97
   },
   "history": {
     "fed_rate": {
@@ -7842,28 +7842,28 @@
   },
   "news": [
     {
-      "title": "《美債》經濟數據好壞參差殖利率止跌回升- 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0dYTWpscng0bWVoMTBiNm9vd1FOeUNmLVBUWngzclVhZWNvVFlfam05T2hEVlBQX2VMZV8ydEdGMFlJTUVoOXY0WGVBOXlXNEowYzV6bjRIODgyRlUxb2ItSlJuYTFUdXh3clhDTFo5QkVXYVlNWnIzQ1lib2RJVUNPdVBuZUNjYlFjUG1HOGo2QQ?oc=5",
-      "published": "Wed, 16 Dec 2026 23:07:00 GMT",
-      "source": "MoneyDJ"
+      "title": "美國通膨難降溫！聯準會官員放鷹：明年還得再升息幾次- 國際 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fZFZscVJsaWRqV2hsdFZTMTdaR2NPemJKbnFZY0diR3dGSlJLVmhlSzV1cVZZRjV1MldIVGpDNVFMSGtEd08zV2Z4a3hiM2ZiY0FnX0RjX3VoRXJhZDVR?oc=5",
+      "published": "Fri, 18 Dec 2026 03:09:00 GMT",
+      "source": "工商時報"
     },
     {
-      "title": "熬過6年虧損美債否極泰來！5%殖利率贏回投資人| 全球財經| 全球 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NWXFLMzY2VHcwd1FfQThEYjREOFBmR3lLU2oxT3c3OWJ1b0t2ckpueTJhTU1QRUYwemprWFY3NEE0bDh4LVlYNVZId3g4Z3Jl?oc=5",
-      "published": "Wed, 16 Dec 2026 15:05:16 GMT",
-      "source": "UDN"
-    },
-    {
-      "title": "外匯速報 - 近月美元指數(DXCON) 大漲0.87%，報106.303元 - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92SFZITVNzZFZlX2FwbjdTYjlLQmRidHFYSDVtRWhyUHN2MVVqWDJrSmlENkIyQ2oxLWNtVFk1aXJ1T2d4dW9MdWU3WmVydzlUTUh3WUJ0WGtDeVRScW9hekFMZXk?oc=5",
-      "published": "Wed, 16 Dec 2026 20:30:23 GMT",
-      "source": "TradingView"
+      "title": "Fed升息陰影 專家喊別急著跑：2027年Q1股債布局機會來了 - Newtalk新聞",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12ZzRJR05MbHRoaHVuN2gtQ2RlSXBLNS1lYVpMU3lMRE45ZW8zcGZnZHBVdlo2SXRyRnZTbnFkZ0RHc0hmZ0tST0VpeElGMzRwZnQ2Uk94QkdrUHc?oc=5",
+      "published": "Fri, 18 Dec 2026 03:42:04 GMT",
+      "source": "Newtalk新聞"
     },
     {
       "title": "美元指數逼近21個月高點，韓元兌美元匯率在1,324韓元附近震盪 - BigGo 財經",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53UkM3bmhsUE5IazQwc0Q4bUZsZkQ2N0dULUFKa0ZrN29HYTh6bHhCMjlSUE1teHQ4dFVfeVlKb3ExTW1vM1hyMXBjclJ3WEtwZDZjS0JyOC1Vd2IwbnJiTFlrbW9keXltZFpNc0xZazVxTnBDZU5IWFJR?oc=5",
       "published": "Tue, 15 Dec 2026 01:35:00 GMT",
       "source": "BigGo 財經"
+    },
+    {
+      "title": "外匯速報 - 近月美元指數(DXCON) 大漲0.87%，報106.303元 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92SFZITVNzZFZlX2FwbjdTYjlLQmRidHFYSDVtRWhyUHN2MVVqWDJrSmlENkIyQ2oxLWNtVFk1aXJ1T2d4dW9MdWU3WmVydzlUTUh3WUJ0WGtDeVRScW9hekFMZXk?oc=5",
+      "published": "Wed, 16 Dec 2026 20:30:23 GMT",
+      "source": "TradingView"
     },
     {
       "title": "【今日要聞】日幣匯率逼近162！原油價格反彈，黃金失守3700 - Mitrade",
