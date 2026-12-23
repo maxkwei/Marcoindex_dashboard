@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 05:52:11 (UTC)",
+  "updated_at": "2026-12-23 05:08:28 (UTC)",
   "latest_macro": {
     "fed_rate": 3.89,
     "us10y_yield": 4.93,
@@ -7,12 +7,12 @@
     "cpi": 337.2,
     "core_cpi": 340.73,
     "pmi": 102.0,
-    "usdtwd": 33.09,
-    "usdjpy": 161.55,
+    "usdtwd": 33.13,
+    "usdjpy": 161.64,
     "usdcny": 6.71,
-    "oil": 81.31,
-    "gold": 3617.0,
-    "dxy": 106.24
+    "oil": 84.34,
+    "gold": 3607.3,
+    "dxy": 106.16
   },
   "history": {
     "fed_rate": {
@@ -7842,28 +7842,40 @@
   },
   "news": [
     {
+      "title": "《美債》消費者信心驟降 10年債殖利率守住5% - 頭條新聞 - 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZExYNnhoVEZEbTZmRkVZckV4OVJQSTRuMHZwRmVka2VoS3hJZXBCSFcxV1F6OVhtbndQQUxBYWNkc2NoUjZuVVVnaC1HS3R3bEsybkZRREltLXVqTG1aVVZSQ3JmMVdYcHJVNlJWakJ5ZDlrUzdXdXEwdktEM1dTYkw0S1RPOFdKMUl6bnF4cXlEZw?oc=5",
+      "published": "Tue, 22 Dec 2026 23:07:00 GMT",
+      "source": "MoneyDJ"
+    },
+    {
+      "title": "美國 10 年期公債殖利率重返 5%，油價與 Fed 升息預期如何影響美股？ - 口袋證券",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uSnRFUHA2X1d3cXQ2Vm40cnp6WU5jRXRiYmJWMmJ2bGxlS3RzYl94aGtFRTVhQi1GZkdlSTNTTFl5dDNxR2dlWHVxRHdwdTkxaUxPZlNTS3ctOElvU2RGUGRlREN1dw?oc=5",
+      "published": "Tue, 22 Dec 2026 06:58:26 GMT",
+      "source": "口袋證券"
+    },
+    {
       "title": "美元指數連6週走強，韓元兌美元匯率測試1,350韓元阻力線 - BigGo 財經",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NdGowd2VmOHFDWU9IdWFQQTBBNWFKNVE4WXhZRGlmQXRSQmg4TkRwLXZRRm92ZHRDc1ZUZGdaaE5SYjFZTG5jNXdTNFc3ZDRLUkhpVjNYVm1zZmhzOGg3WTdNeS1VT2s1R3ptYmV5Z1ZLSFo3UEdtd0VB?oc=5",
       "published": "Sun, 20 Dec 2026 23:55:00 GMT",
       "source": "BigGo 財經"
     },
     {
-      "title": "外資續大買台股 新台幣連二升 叩關33元 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DbFNSZUIzZzZpdFBoWG05UzlBNlFfeVNwNjg3R0dQeFBDVXc5RUttREVTbVpQOVJmMVZvMk40ajk1aHJKelpueFlaSnRUZE53VXVZSUpvaFF5dUhpUGhj?oc=5",
-      "published": "Mon, 21 Dec 2026 19:00:00 GMT",
-      "source": "工商時報"
+      "title": "台股盤勢震盪再殺逾800點 新台幣開升走貶 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjYXptNXJHVlZwYXBtaGdNQzZjSnRBTjFCME1RX1BWN0tncjgyOU9PX0UxckxFamZzZHhmNDhGLW1WSXc1czRQdXJZTlBWYVdoMmJBdFpIMWhXS0lYdEZNSWhwWlhvTm1qSVAzOEx6a2UwbDBKWUFvdtIBX0FVX3lxTFBYYVFZQUhwd1lqSFc0OUtpS3MtTmhiTjEyZU00cjQya2VVb0Y1N2dzaEYyR1htNGlvQWxiRWdhWWJGUDFtM0dZMEtqSDBUQ3RRSnl2Z1hJUy1JZE5mc2V3?oc=5",
+      "published": "Wed, 23 Dec 2026 01:45:31 GMT",
+      "source": "經濟日報"
     },
     {
-      "title": "【今日要聞】原油價格創4個月新低！黃金價格重回3700美元 - Mitrade",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2OFVJdFd3TWZGWkVNb2pjbTdZX2l6aG9NWmhqbjRkbEU1MDZDRllKYXM3a3Y3aGRMTTdQbG81OXpMN0pJOVZBVnRoaFJNR1puWmVNZmRZNTlSdmFiMld6THBjR280QW1mOE9jMS1oSF82aU9BaTVR?oc=5",
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "title": "【今日要聞】中東局勢升溫，原油價格5連漲！黃金失守3600美元 - Mitrade",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TbEhGbllzR2hQTVlpQmFYS0dPS21IbGhpRFdUbnZqbWlSQVQweGZyb28tdS1yczlhNklvTXUySHVJclAtV2Y0QmRpTjc4blpUMjhYYUxFQzMzNjJYaENQWFo0alBfU0xJMUZSYjhUN081SlBxUGI0?oc=5",
+      "published": "Tue, 22 Dec 2026 10:04:02 GMT",
       "source": "Mitrade"
     },
     {
-      "title": "原油暴跌黃金就會漲？美伊談判降溫油價殺回90美元 真正推升金價的是這條利率交易 - 理財周刊",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14ODRYZEVJQk9OMzZiNnk1aWFMZU0yMmNkZ0RjVUFncGdoUmpPMk5ELWdoVVFwN1d4bW03Z25HR21tM1djWWItMG1zOXhXUDdhaElQNFRWU1Zjbm5NUU5xLVVrTXo5X0Zyb0hndjVSRQ?oc=5",
-      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "source": "理財周刊"
+      "title": "沙烏地能源設施遭襲提振原油價格連續第五日上漲。 - FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1JmOV9LNTJGUDlESnpTeHZMMExIMXNJYlNZRTVINmJKLUtoQmVUZXRvYlJIWWNMTzRQdFNZZVM2R1hkaWV0LXFSd0NDaklVS1BrN0FyWldLYms1Y2RhbXptWXZNVXR0a2NOdjFpLUFzZ1VTczFuUDRCZ0xiRWQ2LUgtU0hpVHJFOXdvc1Z2eHNaa0x5a3B3Vk5WY2dHampILWo2c2tXQU9zUGNwQUMyUXQ2ZUI4aW02NFlCZUZobkhGREpULWFuWQ?oc=5",
+      "published": "Tue, 22 Dec 2026 16:43:52 GMT",
+      "source": "FXStreet"
     }
   ]
 }
