@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 05:08:28 (UTC)",
+  "updated_at": "2026-12-24 05:15:10 (UTC)",
   "latest_macro": {
     "fed_rate": 3.89,
     "us10y_yield": 4.93,
@@ -7,12 +7,12 @@
     "cpi": 337.2,
     "core_cpi": 340.73,
     "pmi": 102.0,
-    "usdtwd": 33.13,
-    "usdjpy": 161.64,
-    "usdcny": 6.71,
-    "oil": 84.34,
-    "gold": 3607.3,
-    "dxy": 106.16
+    "usdtwd": 33.05,
+    "usdjpy": 161.84,
+    "usdcny": 6.68,
+    "oil": 80.8,
+    "gold": 3661.1,
+    "dxy": 106.25
   },
   "history": {
     "fed_rate": {
@@ -7842,28 +7842,28 @@
   },
   "news": [
     {
-      "title": "《美債》消費者信心驟降 10年債殖利率守住5% - 頭條新聞 - 新聞 - MoneyDJ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZExYNnhoVEZEbTZmRkVZckV4OVJQSTRuMHZwRmVka2VoS3hJZXBCSFcxV1F6OVhtbndQQUxBYWNkc2NoUjZuVVVnaC1HS3R3bEsybkZRREltLXVqTG1aVVZSQ3JmMVdYcHJVNlJWakJ5ZDlrUzdXdXEwdktEM1dTYkw0S1RPOFdKMUl6bnF4cXlEZw?oc=5",
-      "published": "Tue, 22 Dec 2026 23:07:00 GMT",
-      "source": "MoneyDJ"
+      "title": "《美債》核心PCE增幅創三年新高 殖利率揚 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUDRiZ2xDdzVObmhQTEk4NmpDZkU3aUJTeU5mQTNUNDduRHFSLUpqR05jblBsMXVsSk1WSHlNRVBZVzM2Y25vTFl6enBGeDd3VlFhTml3bG1BajRXLWJUSzNQbHhXM1oxM3lpdWxKd2FhanNxeWN0UVEydTZiMnVjTFd6aU9uUXBKbnJKVnJ0MjY2QQ?oc=5",
+      "published": "Wed, 23 Dec 2026 23:08:00 GMT",
+      "source": "MoneyDJ理財網"
     },
     {
-      "title": "美國 10 年期公債殖利率重返 5%，油價與 Fed 升息預期如何影響美股？ - 口袋證券",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uSnRFUHA2X1d3cXQ2Vm40cnp6WU5jRXRiYmJWMmJ2bGxlS3RzYl94aGtFRTVhQi1GZkdlSTNTTFl5dDNxR2dlWHVxRHdwdTkxaUxPZlNTS3ctOElvU2RGUGRlREN1dw?oc=5",
-      "published": "Tue, 22 Dec 2026 06:58:26 GMT",
-      "source": "口袋證券"
+      "title": "美升息循環法人看債市分歧- 日報 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05eW4tTlJJWFg5cGlvYTZzUk9ISzFvSXlEOUR0bzVSUFNjUHZCaVpYaExJakJQRGZDV1NzRjhPdGM1MzM4THBsZG5Kcy1pZkVURWNPcXV1NW9QMzlKVXFv?oc=5",
+      "published": "Wed, 23 Dec 2026 19:00:00 GMT",
+      "source": "工商時報"
     },
     {
-      "title": "美元指數連6週走強，韓元兌美元匯率測試1,350韓元阻力線 - BigGo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NdGowd2VmOHFDWU9IdWFQQTBBNWFKNVE4WXhZRGlmQXRSQmg4TkRwLXZRRm92ZHRDc1ZUZGdaaE5SYjFZTG5jNXdTNFc3ZDRLUkhpVjNYVm1zZmhzOGg3WTdNeS1VT2s1R3ptYmV5Z1ZLSFo3UEdtd0VB?oc=5",
-      "published": "Sun, 20 Dec 2026 23:55:00 GMT",
-      "source": "BigGo 財經"
+      "title": "美元指數突破106創21個月新高 外媒點名四檔外幣ETF受關注 - PChome Online 新聞",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVE4yeXItT0tob1dYV01RZWtMR3RFU2NhLVE5QTF0M1FiRzkzSTJhMkVxNWtMcWxydkFsaElobFpuN1N3ZE81dTdqNGtiZXdYa25MZ1V4QkNNUzZ5MVgxeGR5WDM1V0hKaHVWRkdQcXE1OUpDZC14akZ2T3JFc2lraklBNl9qVXVNd3JMUg?oc=5",
+      "published": "Wed, 23 Dec 2026 19:38:33 GMT",
+      "source": "PChome Online 新聞"
     },
     {
-      "title": "台股盤勢震盪再殺逾800點 新台幣開升走貶 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjYXptNXJHVlZwYXBtaGdNQzZjSnRBTjFCME1RX1BWN0tncjgyOU9PX0UxckxFamZzZHhmNDhGLW1WSXc1czRQdXJZTlBWYVdoMmJBdFpIMWhXS0lYdEZNSWhwWlhvTm1qSVAzOEx6a2UwbDBKWUFvdtIBX0FVX3lxTFBYYVFZQUhwd1lqSFc0OUtpS3MtTmhiTjEyZU00cjQya2VVb0Y1N2dzaEYyR1htNGlvQWxiRWdhWWJGUDFtM0dZMEtqSDBUQ3RRSnl2Z1hJUy1JZE5mc2V3?oc=5",
-      "published": "Wed, 23 Dec 2026 01:45:31 GMT",
-      "source": "經濟日報"
+      "title": "股匯不同調！日圓逼近162關卡 新台幣再貶破33.1元 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTWpFbzBoT2VONjZiWWJhdmNwMUxNQnlscHBiWjhfWUVQemZhUVZuMXdSTFVSVk1ZRWFQenNPcFVvX3M5c1YyWmYxZWM1OVZIQkk4anp0U1B6U1d0YWUw0gFkQVVfeXFMTS1zUFN1YVZSejhGRU5pYWZGS092RXZpNDZyV0ptbU5ZZXkwaDlaeHRpMTZadjVIWDRiN3pkRDFhSW5FTEY4TElUQzZFOWFiRkxoeGVGbzlaYUtPSENURzE5VFNjbw?oc=5",
+      "published": "Thu, 24 Dec 2026 03:41:27 GMT",
+      "source": "自由財經"
     },
     {
       "title": "【今日要聞】中東局勢升溫，原油價格5連漲！黃金失守3600美元 - Mitrade",
@@ -7872,10 +7872,10 @@
       "source": "Mitrade"
     },
     {
-      "title": "沙烏地能源設施遭襲提振原油價格連續第五日上漲。 - FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1JmOV9LNTJGUDlESnpTeHZMMExIMXNJYlNZRTVINmJKLUtoQmVUZXRvYlJIWWNMTzRQdFNZZVM2R1hkaWV0LXFSd0NDaklVS1BrN0FyWldLYms1Y2RhbXptWXZNVXR0a2NOdjFpLUFzZ1VTczFuUDRCZ0xiRWQ2LUgtU0hpVHJFOXdvc1Z2eHNaa0x5a3B3Vk5WY2dHampILWo2c2tXQU9zUGNwQUMyUXQ2ZUI4aW02NFlCZUZobkhGREpULWFuWQ?oc=5",
-      "published": "Tue, 22 Dec 2026 16:43:52 GMT",
-      "source": "FXStreet"
+      "title": "美伊戰火未熄，金價崩逾三成、油價回落90美元！避險資產為何同步走空？美元與供需揭露市場真正危機 - 理財周刊",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rWlBVWFQ4bU5XWjZKbFB2Z0JjajAyZ0s0WlJRRDJqUTd6R2lkcWpBejFmeHRaOFdlcVVSUFFXTDB4Q2FsT3ZsRFpnZ2FUeHdmdVgzemR1VWV6c05CazhLUDgxZTltN0dZWE5ZZ0Z6UQ?oc=5",
+      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "source": "理財周刊"
     }
   ]
 }
