@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 04:58:57 (UTC)",
+  "updated_at": "2026-12-26 04:57:14 (UTC)",
   "latest_macro": {
     "fed_rate": 3.89,
     "us10y_yield": 4.93,
@@ -8,7 +8,7 @@
     "core_cpi": 340.73,
     "pmi": 102.0,
     "usdtwd": 32.98,
-    "usdjpy": 161.88,
+    "usdjpy": 161.81,
     "usdcny": 6.68,
     "oil": 80.93,
     "gold": 3646.7,
@@ -7842,28 +7842,28 @@
   },
   "news": [
     {
+      "title": "Fed 一邊升息、一邊買美債：年底這筆錢，能當成股市利多嗎？ - vocus.cc",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NNFF1Y0IwQmE3eDlNNWk1WmlmTFA1N0U4LWF2NVJYQms3QUFrMFBpdVNOOUtQMThOMHM2NlpRWUJRYnBtbG5LeVR2bm9xRW5Ddmk2TzBSM3dYdGM0eXfSAWNBVV95cUxOOWRjT25hQzI4cEhzNkoxSTE0VHd2SnMzUV9US1FrMmlwbHYyLTI1VEhZM21yc1lxejFPM3FmZFpoMjZhNi1aZ3JaMG5qb1hrR09BbUJLOVpJSFV2Tk1vbnZPdG8?oc=5",
+      "published": "Sat, 26 Dec 2026 01:15:22 GMT",
+      "source": "vocus.cc"
+    },
+    {
       "title": "聯準會升息、美債還能買嗎？ 國銀：可分批鎖利 - 經濟日報",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uY3FhU3ZuaGlWWXdDSmZIc0t2UWVoMUVsRlNncm5JQkk3QUQ4V2toWlktMzRPQkFDcEh4X1c3SWp0ZnVBRG1QbHhtelBVMEhuM19iZkp1NkN1UdIBX0FVX3lxTE94UFBZcnRvZmdDdk9kU3JqUGwwZ0tOZ3ZySEVRV3BzbUJrb1QwcVVHTHpCUDlFaUZrdzJxTG9ZeFBvYllxb1kyRUJ2LUQyZDdiOHpqWER6REdJQzA5V21F?oc=5",
       "published": "Fri, 25 Dec 2026 02:32:54 GMT",
       "source": "經濟日報"
     },
     {
-      "title": "《美債》消費者信心驟降 10年債殖利率守住5% - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZExYNnhoVEZEbTZmRkVZckV4OVJQSTRuMHZwRmVka2VoS3hJZXBCSFcxV1F6OVhtbndQQUxBYWNkc2NoUjZuVVVnaC1HS3R3bEsybkZRREltLXVqTG1aVVZSQ3JmMVdYcHJVNlJWakJ5ZDlrUzdXdXEwdktEM1dTYkw0S1RPOFdKMUl6bnF4cXlEZw?oc=5",
-      "published": "Tue, 22 Dec 2026 23:07:00 GMT",
-      "source": "MoneyDJ理財網"
+      "title": "聯準會降息落空反升息兩次 美元指數年漲近8%創四年新高 - 商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQOWpOOE1aNkp1UlFBQWNkdHdNUFRjemFrMmRlVkNJd2JnLVRoMDRyNWZJOEpBRTVscUtfUlhadUxtaTZNbjRINk1xT1B3R2l3Y2FIV01vUVVoMzNhVGQ4emdkVm9xaHFBd2REZzZqQlF3RW9Ubjl0XzA4LXRsMmtXdVhWcFBmdjA3NXBQR05lSEM5TkF4bjJXaXY2Vl9yWlZwMUcxOTlXdEJBVTNWT2xPc1JRdHFENWZKdmhEajF6REFSdFlJQ3BZeS1YOHktQjlpYTFBOThQNjdkSkl4Wlh0cUlrc2c5c1dDRHM1UV93TTJteDl1T3lDdGYzQ1d1aTUyNFE2a2RvOXdPNXhSelZ2eXNqbnFMUGdaX2tVenVTVGcyVmpmb01yTjU4Y1U0XzA2WVVwajVhS3dHZkhQVmg4VmhJNGFhTjVFaVBDNk5SLVBEVlhuN2Mzb0JfRnJvOVMwUlhJWmZpemVJRDk1Z0ZTLVRSMnY3ZlpzRUhsaTdlcjQ1Q0dkME9NVQ?oc=5",
+      "published": "Sat, 26 Dec 2026 00:51:20 GMT",
+      "source": "商傳媒 - SUN MEDIA"
     },
     {
       "title": "美元指數(USDindex)匯率, 走勢圖, 即時行情 - Moomoo",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2ZW1nZWtwLXBpenN2YTAyeXdvcWV5OVVTX1A1LWMtWXhLX1JNcVIxUW5HMWxPdFBfbW5OZGRKc2xXN3Mxd1FYM3FsajRaQkk2NmJOMmUweXBvVlk2?oc=5",
       "published": "Thu, 24 Dec 2026 17:52:03 GMT",
       "source": "Moomoo"
-    },
-    {
-      "title": "聯準會緊縮預期助攻 美元指數全年看漲近8%邁向四年最佳 - 商傳媒 - SUN MEDIA",
-      "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNZlJTQmZYQUdrMHJKdHFaSEgtLUpPbVp5eFJySWJxSTlXNWd6SFRyaG1sMVBEWmlPN0tlbkFTcDhDN2ZnVXFERnJaSHhHbnlxYTZudjJmU0RqeTFLdTkwaHJJYlpHRkowVHdwd2ctUEpLV25qQjJYX3VESUpybVIyY2wtU0Y5T0swZnM0aW83TXl0R1A1M21XX0U2SXA3Ni1mdHRUR1ZQNEdiU2NUc1VsTHI3Z0dadGFseTZKY1dHdWJXcXJUT1MtOTZKQllrejV0cmZya21rUUxpZE0xemJTd3lhZUxSMFE3Q3hYZDQ0RlVXYUctWTI2MHhOcnNUMWk5TW9HOFMwRHNyVDVXY053MHZ5eGw5c0p6c3g0TUVPMHExa0ZCS2pTcGRiUWt3VjQydDk4bEJyMUlmTG8zLW5uRy1RcUNNd2JNa2UtSld2TlRXY1FMVGswcGZtRUdtZlMtMUxKTTBqb3lFQTkzcm4xTFFyUTdFMkdYTFpRV0pVMURidUlkVmt5NA?oc=5",
-      "published": "Fri, 25 Dec 2026 02:57:09 GMT",
-      "source": "商傳媒 - SUN MEDIA"
     },
     {
       "title": "【今日要聞】中東局勢升溫，原油價格5連漲！黃金失守3600美元 - Mitrade",
