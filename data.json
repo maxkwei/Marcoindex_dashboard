@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 05:11:21 (UTC)",
+  "updated_at": "2026-12-29 06:17:06 (UTC)",
   "latest_macro": {
     "fed_rate": 3.89,
     "us10y_yield": 4.93,
@@ -7,12 +7,12 @@
     "cpi": 337.2,
     "core_cpi": 340.73,
     "pmi": 102.0,
-    "usdtwd": 33.04,
-    "usdjpy": 162.28,
-    "usdcny": 6.68,
-    "oil": 81.09,
-    "gold": 3629.9,
-    "dxy": 106.28
+    "usdtwd": 33.05,
+    "usdjpy": 162.78,
+    "usdcny": 6.67,
+    "oil": 80.91,
+    "gold": 3627.9,
+    "dxy": 106.44
   },
   "history": {
     "fed_rate": {
@@ -7842,33 +7842,33 @@
   },
   "news": [
     {
-      "title": "美國債市年終緊盯聯準會會議紀錄 市場押注下月續升息 - 商傳媒 - SUN MEDIA",
-      "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQNDRsQXp6aGE5bVJFZDBSODJLd3RtNlZrS0Jvb043ZXh1eDZzV1lHLThfZlBKaFJjTUJ6MXRSUkhRVzRFbERxSDE5ZTZZQ2tvbHB2UGNwcmJiNXJ4a2wyOHhhaEhXNUwxZ2VJNWJQVTlNOHE0RXpVZ0VFa21RXzhScE9CWC1HX3prejhTNjZSUWVxTHFCQVhfSlRrNkpmWmFzbTd2UDVaY1UtRno3d2tJUzVpZ1RJdC1DbkpjRXJXTTdoMHFlZENWUG4xNFlEZlBLYUpfNE5KQmdvRDQtaktCUW1JTHRwNE1SVGlvQWNmcktRN01VWEtPUGd0QVVGY3huWWN4eDJ1MkZSYk9pbjh1eFRmcm55bHFvY0k5R0tBNGNQYkFoTlkwQlFYUGlWY3B2T091QnRzQnRGS1AtMkd5ME13bU45SWlIMHdpdVZINnZGbFZjYzQzV2ZFWEFzZW9Dd3pmZ1NTRm9SMXRuN2E0Smd3WmZzVHA4X2lTVHE0RUFRY00?oc=5",
-      "published": "Sun, 27 Dec 2026 22:39:49 GMT",
-      "source": "商傳媒 - SUN MEDIA"
+      "title": "《美債》緊盯Fed 12月會議紀錄 殖利率窄幅波動 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbGNlUEtaLVkwbmZveHR5Mkpxd0JpYW93YUlYVnhycDFlWEtUcnpfX3BxNHZMRE1LREREMHRrd0l5NUVUV1d1dkZsNVl1c1BmTENCMUE3eGczYVRwQ1ZzNTlrb1hsenpwVkFXaktGRVlTSFEydUdySVNNMWFqX0FqbHFKb1dkV0JlNzdpSFhiSkdtQQ?oc=5",
+      "published": "Mon, 28 Dec 2026 23:03:00 GMT",
+      "source": "MoneyDJ理財網"
     },
     {
-      "title": "輝達信評遭降！Fed升息逼5%，科技股與美債誰先傷？｜讀懂財經・深度特輯 - vocus.cc",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zcmowM0l5dFBGcGpqZExMMFVacllLVVBfb0tINlMtUS11OEIzQVRaTklmai1JcXdFUlNZSDNDQl9ualFBcjAzSWpZb3ZkYUMzNFVaRGtwOHJDX2R0WGfSAWNBVV95cUxOSnhsZUExT1BPWm5mQ0dTdGNrNkE3Y2pZY2JuYUtQaGdrZWpSZktmcUhGVnpIODJjLV9hMDA2ZU1RQVJscGVZWkJhQVFqdng4bktSSGl5Z0pFZmlyODRYOVVyWEU?oc=5",
-      "published": "Sun, 27 Dec 2026 23:30:03 GMT",
-      "source": "vocus.cc"
+      "title": "強美元並非經濟韌性：反而可能倒逼聯準會停止升息 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZeXU1Wi1UeExUc0lsSUVSWDliMldHb28tTExKT181RGlRZERWbEYtd3BaMDNqZjNVVXRIVWktRnlwTW1iVlV1OUNFaw?oc=5",
+      "published": "Mon, 28 Dec 2026 15:00:29 GMT",
+      "source": "鉅亨網"
     },
     {
-      "title": "美元指數(USDindex)匯率, 走勢圖, 即時行情 - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2ZW1nZWtwLXBpenN2YTAyeXdvcWV5OVVTX1A1LWMtWXhLX1JNcVIxUW5HMWxPdFBfbW5OZGRKc2xXN3Mxd1FYM3FsajRaQkk2NmJOMmUweXBvVlk2?oc=5",
-      "published": "Sat, 26 Dec 2026 10:45:12 GMT",
-      "source": "Moomoo"
+      "title": "能源價格回落 歐元承壓 美元指數延續相對強勢 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpc1dsWVFqcXphYkExU0lTRkJsVFg1eXNJTlhKOGNQV3gzTnJ5X2pabnduOFpmX0RJbEhGSGpHanBSNFNody1EVmxkQmluZTEyVEtCZk94QU5Wd9IBX0FVX3lxTE1HQkJFVnc4STVJSUU5UGNudWN2SnJuRXpBX0x5LUx2UWhuVmZTTUVOUDlxN2p4Zk1vSGpYemphQkF2cE1vM1JjeURwV05KcE9YUm5nYzFCS3V4dWZuS2hJ?oc=5",
+      "published": "Sat, 26 Dec 2026 15:26:10 GMT",
+      "source": "經濟日報"
     },
     {
-      "title": "美歐貨幣政策分歧擴大！歐元恐創2015年來最大年度跌幅 日圓面臨干預風險 - 自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SRjFsbDlaeHk2RVZ5TVU0LXdraUdLNGVHSXVWd3QtX2pwLU9NMEExeGFOLU1tN3dUZlVabWg3ZjRsaW80aGZKREJWSEFxOGRCdTVvV3g3bWY?oc=5",
-      "published": "Mon, 28 Dec 2026 02:32:58 GMT",
-      "source": "自由時報"
+      "title": "【即時新聞】美元指數(DXY)今年來上漲逾8%，聯準會緊縮預期支撐匯價強勢表現-川爺講美股 - CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS2VHTjZRMDJDdnR1c0VxYXU5c09wY0VodFZXczhQVUw3UUhEb0NCOE1PZE9JWTkzV3hYWXZhN3haRXB1TXoyMTZ5aVI1RXNYUlgtRlNFeV92SkhfZkxzNXNnWnhENE8yeHVXUDhvZmxXOGlTaG9jcEp4VUg5RnNiZjlJMA?oc=5",
+      "published": "Tue, 29 Dec 2026 04:53:38 GMT",
+      "source": "CMoney投資網誌"
     },
     {
-      "title": "【今日要聞】中東局勢升溫，原油價格5連漲！黃金失守3600美元 - Mitrade",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TbEhGbllzR2hQTVlpQmFYS0dPS21IbGhpRFdUbnZqbWlSQVQweGZyb28tdS1yczlhNklvTXUySHVJclAtV2Y0QmRpTjc4blpUMjhYYUxFQzMzNjJYaENQWFo0alBfU0xJMUZSYjhUN081SlBxUGI0?oc=5",
-      "published": "Tue, 22 Dec 2026 10:04:02 GMT",
+      "title": "【財經縱覽】：黃金終結兩連漲、WTI原油下探80關口，美國天然氣期貨挫近15%，美股三大指數收跌 - Mitrade",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11WW1mLUk2b2YteTRJcFNJZERVamdzOGxfcjRKNXZ2Tzd3WlQxc29kc3h3Y01nMEVBSVM1cFVNX0taUkdnTXhkb0lhcFM3WnltZjNHZE1feXU4b3E1bU9RNDVXbnFhQ1lxaTlBeXNSUTBja3FNZ3JELXVDNFctVWc?oc=5",
+      "published": "Tue, 29 Dec 2026 00:40:39 GMT",
       "source": "Mitrade"
     },
     {
