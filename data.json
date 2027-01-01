@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-31 05:26:08 (UTC)",
+  "updated_at": "2027-01-01 05:46:59 (UTC)",
   "latest_macro": {
     "fed_rate": 4.14,
-    "us10y_yield": 5.07,
-    "us20y_yield": 5.49,
+    "us10y_yield": 5.06,
+    "us20y_yield": 5.5,
     "cpi": 337.2,
     "core_cpi": 340.73,
     "pmi": 102.0,
-    "usdtwd": 33.05,
-    "usdjpy": 162.41,
+    "usdtwd": 33.07,
+    "usdjpy": 162.55,
     "usdcny": 6.66,
     "oil": 80.9,
-    "gold": 3533.6,
-    "dxy": 107.0
+    "gold": 3596.7,
+    "dxy": 107.44
   },
   "history": {
     "fed_rate": {
@@ -1320,7 +1320,7 @@
         5.29,
         4.94,
         4.93,
-        5.07
+        5.06
       ]
     },
     "us20y_yield": {
@@ -1974,7 +1974,7 @@
         5.68,
         5.34,
         5.35,
-        5.49
+        5.5
       ]
     },
     "cpi": {
@@ -7206,7 +7206,7 @@
         4186.7,
         3898.9,
         3898.9,
-        3533.6
+        3596.7
       ]
     },
     "dxy": {
@@ -7860,39 +7860,39 @@
         101.45,
         101.88,
         104.39,
-        107.0
+        107.44
       ]
     }
   },
   "news": [
     {
-      "title": "美債殖利率升破 5% 壓抑美股 市場緊盯聯準會議事錄 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOMUNHRTRrdlRBUFY5SXJsbWgySmtqVFVIaXhWNl9yVjJCcVg0Wml6R0ptblNBNUhrRlVFZEdLTWJTT180WVAxamlTaktiMUg0QlU0ZE5YNnJlM0VLTjNmNFpFcTB5bEhGZ1lGRWFya1gxWGFDN1NPQkRpRloyRUwtcTJaWEtvSHZmcUNvZmxObHRXS2hzdWlvN2NKaWVNTXExbGVtRU5QM2xKVHFzMkx0QTRBbHExeUdlMzVuOU12YnpMV1NZNHN1Y05lS0kwb0dxQzFoclVZejQtUmhfd3VmazFHcjQyUXBzX2tmc2x5OGpuWjg1Wm5WekkxLU5LSFRjZFQ4M2d1bmRTOGdtSkQ2QUxGOUdiUFhwRUNLNmd4YnBiRWN3NjdxQmVsMEtpc0hnYzUzZUNBRW5tSXlxbVZYZWtYcTJ3dHFFbkRBUG5Rd2laWHRuZW0ySzVIY0I?oc=5",
-      "published": "Wed, 30 Dec 2026 22:33:48 GMT",
-      "source": "Yahoo股市"
+      "title": "美債拉響5%警報！Fed 2027年恐升息3次 經濟學家：遲早會出事 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKMWxSRGhGZU9STHdobzVzSlpyUDhvcjJOa1VTWkd3SmROZHNuX2xGV0dmY2pPcWJrVDdBTHpfV3JWTGhuRWJ5QXkzbEdLRHM?oc=5",
+      "published": "Thu, 31 Dec 2026 23:21:37 GMT",
+      "source": "鉅亨網"
     },
     {
-      "title": "《美債》10年債殖利率料逾5%封關 25年來首見 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbF83SVNXeTVTbTFlUFFTV0hxVlA2TzBVVE5jWjFSOTlaUmNub2cxX3dnX1ZNQXEzeUNhWWdheGY4dFlPbHB4N3hZMm52TGdjWjRTUEpzSVRjcElfMFJwUENKdDZqNDAtbVM5bG5MVUs3MERzdVY5aF9TQ2xIbVF0bk5XNi1rd3BNak9GSjFoVTBuQQ?oc=5",
-      "published": "Wed, 30 Dec 2026 23:01:00 GMT",
-      "source": "MoneyDJ理財網"
+      "title": "美債封關亮起「5％警訊」！知名經濟學家直言「遲早會有地方出問題」 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MUnlCcHpZYU9oczNTZEg5X2ExMUpEWXMtUjRkQlNLZkpfM2NiVG9oczVvRTFOS2VXeUhUajJmTUk1cUtITUNnczhDdWpmUjdWbUtKejh1UktKS3FFWWxV?oc=5",
+      "published": "Fri, 01 Jan 2027 05:39:00 GMT",
+      "source": "工商時報"
     },
     {
-      "title": "聯準會鷹派會議紀要推升美元指數至106.95，韓元兌美元匯率在1,330韓元後段震盪 - BigGo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ienZWS3lla0YtaDI5Q1RYbkFadlpnMk5JbmRyUDRrQTZobXB1YVl1cmhLWkswaGV6RGM4aG5VUnB1X0pqc3F5QTE1blA4YWFUVlVMSGJpZ2pBMkxaLU5ubU00dURuM01EMVZ0QXYzQ1dPbXFxdGxuV2RR?oc=5",
-      "published": "Thu, 31 Dec 2026 00:05:00 GMT",
-      "source": "BigGo 財經"
+      "title": "美元創逾十年最大年度漲幅 強勢匯率恐重擊跨國企業獲利 - 商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOQy1EQWpTT0dPTjcxYWt6SzhBZ1o5Um1GUTBGMWhpcFRBZlFzRkFRUTZYT3QxckQxelpfQjRmck94NmRQOENkaUYxOFB1RFhxanJZVjZoQlo5T3JnQlpJcXYyUi1JTGg5bzhJZHlBeTU0ZGpIWjJXTEMzWXdJTUg2QmxZcHA0TUFQOFNSQmNsVVhnOHUzdFdvZm41RG5GR2xFdk0tTnVyQUdXREw4WVB2U1BOTDhGdGNVcDRPUFhvbFdFUjlfcGRtby1QWlAyRS1GS21Ob1dPQ3NrOHk4YWFoazZMRmFDbVhsSDZuQTc4Vk9XU3B6NmEyTVhMbEc3dFhkOURDMWFMV3NmRE9YRllGcGU1WlIwcG83YVNfQ2JnNUNxSHRXSHRWVkJtQkhqcUNoTVgzc0FtS1hLZVhOc2J1MGh2Mm53ZktLTkZLMVhidnFjTkRTcmhGd2xYZ3QzcXFzNHRhdk1sckVaUGhNQ2RpdW83SWRVVXd2RU5DOFlSQkZ1ZHl0VXB1eGlNVEE1WDg?oc=5",
+      "published": "Fri, 01 Jan 2027 03:24:16 GMT",
+      "source": "商傳媒 - SUN MEDIA"
     },
     {
-      "title": "美元指數(USDindex)匯率, 走勢圖, 即時行情 - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPaFM2SEhBYWlqdHJ0OWRINHJlN3ZDaU9rdC1ScHdKd3hWald5cTFfY2dZb24xZk1yTFNwRFp0M2hoTmd1T2FKMDlobHB6TzN4U0VPVTNDbEVQV2FXd2RHM0dvenU5QksxSUJLRXZWb1hpb2hWa09ZNkM0c2FxS1pFSURQclMySklyQ3JPZ0VNWDdNU01wZ2d5bG1sbElVVl9OZi1NbHRFWDdHX1FLOFN0a1VHWTR2TkpjZHNPa0dYQkxaZWwtNVZIUnFQSzhNSER6VUNVdUdWMTRCRXlpb0ZrZTJsYVRaZGlhWi1ibUNCWUt6U1VHMUxJbnZzUnhXSmVYSGhtRGcyMGhQMmJQbTJCYnFPclc0SFRVNk1oSS1yOUZhQ1J2ZTY1andMektTV2hnamtCdUhPdTY4VXdZaXJkcm5xR1FTX2J1b1g5ZFdnOHJuUENxX0dkcHJrOGIwZGZoOHNCUGQ0b3pCMmhxbWxRMS1ZQQ?oc=5",
-      "published": "Wed, 30 Dec 2026 09:38:24 GMT",
-      "source": "Moomoo"
+      "title": "緊盯外資動向 新台幣力穩33元 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WN2FXWHdZaUNFZEM4aVBIYlJUTTRHR0c5VEZzcXJGc0JiM0RNaVVTN3llZ0ppWEJLTHZUeGdGazBBMFBvLUlRWFdlSDJmcWVrUVZ1VGtaMHQtOUNKZ0JF?oc=5",
+      "published": "Thu, 31 Dec 2026 19:00:00 GMT",
+      "source": "工商時報"
     },
     {
-      "title": "【財經縱覽】：黃金重挫逾1%失守3600、WTI原油四連跌，美股三大指數承壓，Anthropic挫2.5% - Mitrade",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKMzh4SkxqLUJqbTgydkpnc2hGelZXOWFaS1VveVlFV3d1VFE2SnlZVk5QcXdZX3VZcEpwRnhSbklXUTVhdGJKSkFfakJpZl93a1FnQzlReHNSN3p4RkZJTVRSWENHTWd4dDE4anNUT2Zzbkx1SDJveTJzXzI0VEk?oc=5",
-      "published": "Wed, 30 Dec 2026 00:34:13 GMT",
+      "title": "【財經縱覽】：黃金終結兩連漲、WTI原油下探80關口，美國天然氣期貨挫近15%，美股三大指數收跌 - Mitrade",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11WW1mLUk2b2YteTRJcFNJZERVamdzOGxfcjRKNXZ2Tzd3WlQxc29kc3h3Y01nMEVBSVM1cFVNX0taUkdnTXhkb0lhcFM3WnltZjNHZE1feXU4b3E1bU9RNDVXbnFhQ1lxaTlBeXNSUTBja3FNZ3JELXVDNFctVWc?oc=5",
+      "published": "Tue, 29 Dec 2026 00:40:39 GMT",
       "source": "Mitrade"
     },
     {
