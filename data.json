@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 05:46:59 (UTC)",
+  "updated_at": "2027-01-02 05:14:11 (UTC)",
   "latest_macro": {
     "fed_rate": 4.14,
     "us10y_yield": 5.06,
@@ -8,7 +8,7 @@
     "core_cpi": 340.73,
     "pmi": 102.0,
     "usdtwd": 33.07,
-    "usdjpy": 162.55,
+    "usdjpy": 162.43,
     "usdcny": 6.66,
     "oil": 80.9,
     "gold": 3596.7,
@@ -7864,42 +7864,5 @@
       ]
     }
   },
-  "news": [
-    {
-      "title": "美債拉響5%警報！Fed 2027年恐升息3次 經濟學家：遲早會出事 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKMWxSRGhGZU9STHdobzVzSlpyUDhvcjJOa1VTWkd3SmROZHNuX2xGV0dmY2pPcWJrVDdBTHpfV3JWTGhuRWJ5QXkzbEdLRHM?oc=5",
-      "published": "Thu, 31 Dec 2026 23:21:37 GMT",
-      "source": "鉅亨網"
-    },
-    {
-      "title": "美債封關亮起「5％警訊」！知名經濟學家直言「遲早會有地方出問題」 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MUnlCcHpZYU9oczNTZEg5X2ExMUpEWXMtUjRkQlNLZkpfM2NiVG9oczVvRTFOS2VXeUhUajJmTUk1cUtITUNnczhDdWpmUjdWbUtKejh1UktKS3FFWWxV?oc=5",
-      "published": "Fri, 01 Jan 2027 05:39:00 GMT",
-      "source": "工商時報"
-    },
-    {
-      "title": "美元創逾十年最大年度漲幅 強勢匯率恐重擊跨國企業獲利 - 商傳媒 - SUN MEDIA",
-      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOQy1EQWpTT0dPTjcxYWt6SzhBZ1o5Um1GUTBGMWhpcFRBZlFzRkFRUTZYT3QxckQxelpfQjRmck94NmRQOENkaUYxOFB1RFhxanJZVjZoQlo5T3JnQlpJcXYyUi1JTGg5bzhJZHlBeTU0ZGpIWjJXTEMzWXdJTUg2QmxZcHA0TUFQOFNSQmNsVVhnOHUzdFdvZm41RG5GR2xFdk0tTnVyQUdXREw4WVB2U1BOTDhGdGNVcDRPUFhvbFdFUjlfcGRtby1QWlAyRS1GS21Ob1dPQ3NrOHk4YWFoazZMRmFDbVhsSDZuQTc4Vk9XU3B6NmEyTVhMbEc3dFhkOURDMWFMV3NmRE9YRllGcGU1WlIwcG83YVNfQ2JnNUNxSHRXSHRWVkJtQkhqcUNoTVgzc0FtS1hLZVhOc2J1MGh2Mm53ZktLTkZLMVhidnFjTkRTcmhGd2xYZ3QzcXFzNHRhdk1sckVaUGhNQ2RpdW83SWRVVXd2RU5DOFlSQkZ1ZHl0VXB1eGlNVEE1WDg?oc=5",
-      "published": "Fri, 01 Jan 2027 03:24:16 GMT",
-      "source": "商傳媒 - SUN MEDIA"
-    },
-    {
-      "title": "緊盯外資動向 新台幣力穩33元 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WN2FXWHdZaUNFZEM4aVBIYlJUTTRHR0c5VEZzcXJGc0JiM0RNaVVTN3llZ0ppWEJLTHZUeGdGazBBMFBvLUlRWFdlSDJmcWVrUVZ1VGtaMHQtOUNKZ0JF?oc=5",
-      "published": "Thu, 31 Dec 2026 19:00:00 GMT",
-      "source": "工商時報"
-    },
-    {
-      "title": "【財經縱覽】：黃金終結兩連漲、WTI原油下探80關口，美國天然氣期貨挫近15%，美股三大指數收跌 - Mitrade",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11WW1mLUk2b2YteTRJcFNJZERVamdzOGxfcjRKNXZ2Tzd3WlQxc29kc3h3Y01nMEVBSVM1cFVNX0taUkdnTXhkb0lhcFM3WnltZjNHZE1feXU4b3E1bU9RNDVXbnFhQ1lxaTlBeXNSUTBja3FNZ3JELXVDNFctVWc?oc=5",
-      "published": "Tue, 29 Dec 2026 00:40:39 GMT",
-      "source": "Mitrade"
-    },
-    {
-      "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6% - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmeG9wdVlxZDlkSFRXeUpvUDNrSGZMNFFxTFhBMzRxTUd1TFJhN2FIZ29xazlMeDQzVXhXOWc4bHZKRGRiWVcxaW53ZC1oVk0?oc=5",
-      "published": "Sat, 26 Dec 2026 09:10:07 GMT",
-      "source": "鉅亨網"
-    }
-  ]
+  "news": []
 }
